@@ -159,5 +159,19 @@
     "all_eight_figure_families_regenerated": true,
     "normal_and_optimized_negative_controls_passed": true,
     "failed_rerun_overwrites_stale_pass": true
+  },
+  "generation_checks": {
+    "test_cases": 9,
+    "normal_and_optimized_runs_passed": true,
+    "outbound_socket_connections_blocked": true,
+    "live_model_calls": 0,
+    "borda_selections_reproduced": 100,
+    "kimi_self_consistency_selections_reproduced": 100,
+    "kimi_self_refinement_final_answers_verified": 100,
+    "simulated_all_reported_protocols": true,
+    "interrupted_generation_and_resume_verified": true,
+    "accepted_call_records_unchanged_on_resume": true,
+    "persistent_retry_and_budget_limits_verified": true,
+    "published_data_configs_prompts_reference_tables_and_figures_unchanged": true
   }
 }

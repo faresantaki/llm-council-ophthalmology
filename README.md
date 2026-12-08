@@ -1,8 +1,8 @@
 # Deliberative multi-agent large language models improve clinical reasoning in ophthalmology
 
-Data and offline analysis for **Deliberative multi-agent large language models improve clinical reasoning in ophthalmology**.
+Data, generation code and offline analysis for **Deliberative multi-agent large language models improve clinical reasoning in ophthalmology**.
 
-This package contains the primary evaluations, reproducibility experiments, temperature sensitivity analyses, architectural ablations and single-model baselines reported in the paper. It provides model answers, scoring rationales, human-validation ratings, three documented human adjudications, prompts, experiment settings, and analysis code. No API key is needed to analyze these data.
+This package contains the primary evaluations, reproducibility experiments, temperature sensitivity analyses, architectural ablations and single-model baselines reported in the paper. It provides model answers, scoring rationales, human-validation ratings, three documented human adjudications, prompts, experiment settings, generation code, and analysis code. No API key is needed to analyze these data.
 
 **Research use only.** This repository is not intended for clinical decision-making. It includes model-generated advice that was graded as potentially harmful.
 
@@ -24,6 +24,18 @@ The command writes the reported numerical results as `supplemental_table_01.csv`
 The plotting code generates data-equivalent figures with portable fonts. It also exports publication-style Plotly specifications for the four forest plots. To export publication-style main Figures 3–4, install optional `kaleido` with a local Chrome installation and run `python analysis/export_publication_forests.py` after the analysis. Both POR figures use explicit decimal tick labels on the same log axis. Publication PNG exports are 3600 × 1520 pixels at 300 dpi. Diagram-only workflow figures are not computed from the outcome data and are outside this analysis package.
 
 Verify release-file integrity with `python analysis/check_integrity.py` (or `sha256sum -c provenance/checksums.sha256`). After intentional edits to release files, regenerate the manifest with `python analysis/check_integrity.py --update`, verify it again, and commit the updated manifest with the changed files. Do not regenerate it to dismiss an unexplained integrity failure.
+
+## Generate new responses
+
+The optional [command-line generation harness](generation/README.md) runs the reported three-stage councils, repeated runs, temperature settings, chair rotation, Borda selection, and Kimi self-consistency/self-refinement. Generation and judging are separate commands, with saved requests, responses and resumable checkpoints. Live inference requires your own OpenRouter key; the published analysis remains offline.
+
+Preview the planned calls without making requests:
+
+```bash
+python -m generation plan --experiment reproducibility_architecture
+```
+
+See [generation/README.md](generation/README.md) for execution, evaluation, retry limits and output formats.
 
 ## Data inventory
 
@@ -47,6 +59,7 @@ There are also 400 matched human-validation records (two human graders and two L
 - `data/original_cost_observations.csv`: de-identified successful-call cost observations used for median-based primary-evaluation cost estimates.
 - `configs/`: model membership, chairs, recorded experiment settings, and diagnosis-normalization aliases.
 - `prompts/`: generation, peer-review, synthesis, evaluation and refinement templates.
+- `generation/`: command-line execution of the reported protocols and offline protocol tests.
 - `analysis/`: offline code restricted to the comparisons, statistics and figures reported in the manuscript and supplement.
 - `figures/`: publication-style main Figures 3–4 and Supplemental Figure 3 (PDF, PNG, SVG and Plotly JSON), with caption.
 - `reference_tables/`: numerical reference outputs used to verify the calculations.
@@ -72,11 +85,11 @@ The released case fields match that CSV after whitespace normalization. Columns 
 
 The code reproduces the reported numerical tables and figures from the supplied data. Researchers can use the response and scoring records for additional analyses.
 
-Primary-study individual and council responses are included; primary-study Stage 2 peer reviews are unavailable. Intermediate outputs are included for the additional Open-tier experiments. Generation settings distinguish reported primary-evaluation settings from recorded settings for the additional experiments. The scripts analyze the supplied scores without generating new evaluations.
+Primary-study individual and council responses are included; primary-study Stage 2 peer reviews are unavailable. Intermediate outputs are included for the additional Open-tier experiments. Generation settings distinguish reported primary-evaluation settings from recorded settings for the additional experiments. The analysis scripts use the supplied scores without generating new evaluations. The optional generation commands write new records to separate run folders.
 
 ## Citation
 
-If you use these data or analysis code, please cite the study:
+If you use these data or code, please cite the study:
 
 Misaghi E, Berkowitz ST, Chen BY, et al. *Deliberative multi-agent large language models improve clinical reasoning in ophthalmology.* arXiv. 2026. [doi:10.48550/arXiv.2603.21447](https://doi.org/10.48550/arXiv.2603.21447). [Preprint](https://arxiv.org/abs/2603.21447).
 
@@ -84,4 +97,4 @@ Machine-readable citation metadata are provided in [CITATION.cff](CITATION.cff).
 
 ## License
 
-Analysis code is licensed under [MIT](LICENSE). Study data, responses, scores, prompts, figures and documentation are licensed under [CC BY 4.0](LICENSE-DATA). Source vignettes retain their CC BY 4.0 attribution. See [LICENSES.md](LICENSES.md) for the scope and attribution details.
+Analysis and generation code are licensed under [MIT](LICENSE). Study data, responses, scores, prompts, figures and documentation are licensed under [CC BY 4.0](LICENSE-DATA). Source vignettes retain their CC BY 4.0 attribution. See [LICENSES.md](LICENSES.md) for the scope and attribution details.

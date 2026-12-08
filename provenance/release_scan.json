@@ -1,6 +1,6 @@
 {
   "scope": "Public repository files",
-  "files_scanned": 86,
+  "files_scanned": 95,
   "patterns_checked": [
     "OpenRouter credential",
     "other API credential",

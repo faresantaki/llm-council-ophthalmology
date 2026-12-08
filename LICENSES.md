@@ -2,7 +2,7 @@
 
 | Material | License |
 |---|---|
-| Analysis code in `analysis/` and software configuration (`requirements.txt`, `.gitignore`) | [MIT](LICENSE) |
+| Analysis and generation code in `analysis/` and `generation/` and software configuration (`requirements.txt`, `.gitignore`) | [MIT](LICENSE) |
 | Study data, response collection, scores, annotations, prompts, experiment settings, figures, reference tables, provenance records and repository documentation | [CC BY 4.0](LICENSE-DATA) |
 | Source clinical vignettes and reference narratives | CC BY 4.0, attributed below |
 

@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / 'provenance/checksums.sha256'
 DIRECTORIES = {'analysis', 'configs', 'data', 'prompts', 'provenance',
-               'reference_tables', 'figures'}
+               'reference_tables', 'figures', 'generation'}
 ROOT_FILES = {'.gitignore', 'README.md', 'DATA_DICTIONARY.md', 'ANALYSIS_NOTES.md',
               'LICENSES.md', 'LICENSE', 'LICENSE-DATA', 'MANUSCRIPT_OUTPUTS.md',
               'requirements.txt', 'CITATION.cff'}
