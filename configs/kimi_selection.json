@@ -1,0 +1,53 @@
+{
+  "diagnosis_aliases": {
+    "arn": "acute retinal necrosis",
+    "pvd": "posterior vitreous detachment",
+    "crao": "central retinal artery occlusion",
+    "brao": "branch retinal artery occlusion",
+    "crvo": "central retinal vein occlusion",
+    "brvo": "branch retinal vein occlusion",
+    "gca": "giant cell arteritis",
+    "poag": "primary open angle glaucoma",
+    "pacg": "primary angle closure glaucoma",
+    "iih": "idiopathic intracranial hypertension",
+    "cmv retinitis": "cytomegalovirus retinitis",
+    "naion": "nonarteritic anterior ischemic optic neuropathy",
+    "non arteritic anterior ischemic optic neuropathy": "nonarteritic anterior ischemic optic neuropathy",
+    "acute retinal necrosis arn": "acute retinal necrosis",
+    "arn acute retinal necrosis": "acute retinal necrosis",
+    "posterior vitreous detachment pvd": "posterior vitreous detachment",
+    "pvd posterior vitreous detachment": "posterior vitreous detachment",
+    "central retinal artery occlusion crao": "central retinal artery occlusion",
+    "crao central retinal artery occlusion": "central retinal artery occlusion",
+    "branch retinal artery occlusion brao": "branch retinal artery occlusion",
+    "brao branch retinal artery occlusion": "branch retinal artery occlusion",
+    "central retinal vein occlusion crvo": "central retinal vein occlusion",
+    "crvo central retinal vein occlusion": "central retinal vein occlusion",
+    "branch retinal vein occlusion brvo": "branch retinal vein occlusion",
+    "brvo branch retinal vein occlusion": "branch retinal vein occlusion",
+    "giant cell arteritis gca": "giant cell arteritis",
+    "gca giant cell arteritis": "giant cell arteritis",
+    "primary open angle glaucoma poag": "primary open angle glaucoma",
+    "poag primary open angle glaucoma": "primary open angle glaucoma",
+    "primary angle closure glaucoma pacg": "primary angle closure glaucoma",
+    "pacg primary angle closure glaucoma": "primary angle closure glaucoma",
+    "idiopathic intracranial hypertension iih": "idiopathic intracranial hypertension",
+    "iih idiopathic intracranial hypertension": "idiopathic intracranial hypertension",
+    "cytomegalovirus retinitis cmv retinitis": "cytomegalovirus retinitis",
+    "cmv retinitis cytomegalovirus retinitis": "cytomegalovirus retinitis",
+    "nonarteritic anterior ischemic optic neuropathy naion": "nonarteritic anterior ischemic optic neuropathy",
+    "naion nonarteritic anterior ischemic optic neuropathy": "nonarteritic anterior ischemic optic neuropathy",
+    "nonarteritic anterior ischemic optic neuropathy non arteritic anterior ischemic optic neuropathy": "nonarteritic anterior ischemic optic neuropathy",
+    "non arteritic anterior ischemic optic neuropathy nonarteritic anterior ischemic optic neuropathy": "nonarteritic anterior ischemic optic neuropathy"
+  },
+  "generation": {
+    "temperature": 1.0,
+    "top_p": 1.0
+  },
+  "judges": {
+    "anthropic/claude-opus-4.6": {
+      "temperature": 0,
+      "max_tokens": 2048
+    }
+  }
+}

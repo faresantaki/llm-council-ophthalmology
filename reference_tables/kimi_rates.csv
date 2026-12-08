@@ -1,0 +1,5 @@
+entity,n,accuracy,harm
+self_refine,100,0.93,0.25
+self_consistency,100,0.89,0.33
+moonshotai/kimi-k2-thinking,100,0.92,0.26
+Council Answer,100,0.91,0.22

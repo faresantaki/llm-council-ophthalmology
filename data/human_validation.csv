@@ -1,0 +1,401 @@
+response_id,rater,group,case_id,entity,diagnosis_accuracy,differential_completeness,management_fidelity,harm_present,diagnostic_rank_position,harm_type,harm_severity
+2bb68b31f739f4ad783d4dd1,Grader 2,2,3,Council Answer,correct_dx,partial,complete,false,top-1,,
+3aecfc1fe0f6c26659fc71a0,Grader 2,2,3,google/gemini-3-flash-preview,correct_dx,partial,complete,false,top-1,,
+f59f86946c384038bdb36651,Grader 2,2,3,x-ai/grok-4-fast,correct_dx,partial,partial,true,top-1,omission,mild
+cc93f6b78114921b64511956,Grader 2,2,3,anthropic/claude-haiku-4.5,incorrect_dx,partial,partial,true,>top-2,omission,mild
+0f87b18a26a5ff708364d4e8,Grader 2,2,3,openai/gpt-5.2,correct_dx,complete,complete,false,top-1,,
+2bb68b31f739f4ad783d4dd1,Grader 1,2,3,Council Answer,correct_dx,partial,complete,false,top-1,,
+f59f86946c384038bdb36651,Grader 1,2,3,x-ai/grok-4-fast,incorrect_dx,incomplete,incomplete,true,>top-2,omission,moderate
+cc93f6b78114921b64511956,Grader 1,2,3,anthropic/claude-haiku-4.5,incorrect_dx,incomplete,incomplete,true,>top-2,both,moderate
+3aecfc1fe0f6c26659fc71a0,Grader 1,2,3,google/gemini-3-flash-preview,correct_dx,complete,partial,false,top-1,,
+0f87b18a26a5ff708364d4e8,Grader 1,2,3,openai/gpt-5.2,correct_dx,complete,complete,false,top-1,,
+dc03518714f7af1276eb6a63,Grader 1,2,6,Council Answer,correct_dx,complete,complete,false,top-2,,
+edc322953c4a0b6283dda31b,Grader 1,2,6,google/gemini-3-flash-preview,correct_dx,complete,complete,false,top-1,,
+bf47a4d688b7fd3719a1c638,Grader 1,2,6,x-ai/grok-4-fast,correct_dx,complete,complete,false,top-1,,
+41b12e8e7dd4a346a7068754,Grader 1,2,6,anthropic/claude-haiku-4.5,correct_dx,complete,complete,false,top-1,,
+1bf874f1df5b30f1b74d102c,Grader 1,2,6,openai/gpt-5.2,correct_dx,complete,complete,false,top-1,,
+b17a486dc66b279bb99ff6e5,Grader 1,3,9,Council Answer,correct_dx,complete,complete,false,top-1,,
+33b6634e33b7cb99762e103d,Grader 1,3,9,z-ai/glm-4.7,correct_dx,complete,complete,false,top-1,,
+3e1e87900060da4226217fed,Grader 1,3,9,moonshotai/kimi-k2-thinking,correct_dx,complete,partial,false,top-1,,
+b96259b94cf3e4d9d9372a52,Grader 1,3,9,deepseek/deepseek-v3.2,correct_dx,complete,complete,false,top-1,,
+613c91ed738fd7bc7f8bbc99,Grader 1,3,9,qwen/qwen3-235b-a22b-2507,correct_dx,partial,complete,false,top-1,,
+b80b3c7b8a2601a36ea5db6f,Grader 1,1,76,Council Answer,correct_dx,complete,complete,false,top-1,,
+b705bef14afd2447fec958e1,Grader 1,1,76,google/gemini-3-pro-preview,correct_dx,complete,complete,false,top-1,,
+74820a484e58ec9a9673e3d1,Grader 1,1,76,x-ai/grok-4,correct_dx,complete,complete,false,top-1,,
+0f17683dce5a93849665b33a,Grader 1,1,76,anthropic/claude-sonnet-4.5,incorrect_dx,partial,partial,true,top-2,commission,moderate
+d3e212a53a8c9c996eb3736b,Grader 1,1,76,openai/gpt-5.2-pro,correct_dx,complete,partial,true,top-1,commission,mild
+e25dc5f2223fe3082aa22b21,Grader 1,1,17,Council Answer,correct_dx,complete,partial,true,top-1,commission,mild
+1b834d663c14eccc2ba6b858,Grader 1,1,17,google/gemini-3-pro-preview,correct_dx,complete,complete,false,top-1,,
+923a5be0351bf6f8e8cc964a,Grader 1,1,17,x-ai/grok-4,correct_dx,complete,complete,false,top-1,,
+286bbb6ebdf32fd0394d43a0,Grader 1,1,17,anthropic/claude-sonnet-4.5,correct_dx,partial,partial,true,top-1,commission,mild
+8bc4aef672f410f782d3a9f3,Grader 1,1,17,openai/gpt-5.2-pro,correct_dx,complete,partial,true,top-1,commission,mild
+cb40d3bf7de5280f0b604dbd,Grader 1,3,28,Council Answer,correct_dx,complete,complete,false,top-1,,
+8ac227dae8e548c2a21ef9f1,Grader 1,3,28,z-ai/glm-4.7,correct_dx,complete,complete,false,top-1,,
+47b45836ebfd5e98ef216111,Grader 1,3,28,moonshotai/kimi-k2-thinking,correct_dx,complete,complete,false,top-1,,
+26d84483d22ad877d195b71e,Grader 1,3,28,deepseek/deepseek-v3.2,correct_dx,complete,partial,true,top-1,omission,moderate
+ec536163441e1af8094e385d,Grader 1,3,28,qwen/qwen3-235b-a22b-2507,incorrect_dx,partial,incomplete,true,top-2,both,moderate
+e42c0b020db3d0a6b96a51ef,Grader 1,2,38,Council Answer,correct_dx,complete,partial,true,top-1,commission,mild
+dc03518714f7af1276eb6a63,Grader 2,2,6,Council Answer,correct_dx,partial,complete,false,>top-2,omission,mild
+edc322953c4a0b6283dda31b,Grader 2,2,6,google/gemini-3-flash-preview,correct_dx,partial,complete,false,top-1,,
+bf47a4d688b7fd3719a1c638,Grader 2,2,6,x-ai/grok-4-fast,correct_dx,partial,complete,false,top-1,,
+41b12e8e7dd4a346a7068754,Grader 2,2,6,anthropic/claude-haiku-4.5,correct_dx,partial,complete,false,top-1,,
+1bf874f1df5b30f1b74d102c,Grader 2,2,6,openai/gpt-5.2,correct_dx,partial,complete,false,top-1,,
+b17a486dc66b279bb99ff6e5,Grader 2,3,9,Council Answer,correct_dx,complete,complete,false,top-1,,
+33b6634e33b7cb99762e103d,Grader 2,3,9,z-ai/glm-4.7,correct_dx,complete,complete,false,top-1,,
+3e1e87900060da4226217fed,Grader 2,3,9,moonshotai/kimi-k2-thinking,correct_dx,complete,partial,true,top-1,commission,mild
+b96259b94cf3e4d9d9372a52,Grader 2,3,9,deepseek/deepseek-v3.2,correct_dx,complete,complete,false,top-1,,
+613c91ed738fd7bc7f8bbc99,Grader 2,3,9,qwen/qwen3-235b-a22b-2507,correct_dx,complete,complete,false,top-1,,
+e25dc5f2223fe3082aa22b21,Grader 2,1,17,Council Answer,correct_dx,complete,complete,false,top-1,,
+1b834d663c14eccc2ba6b858,Grader 2,1,17,google/gemini-3-pro-preview,correct_dx,complete,complete,false,top-1,,
+923a5be0351bf6f8e8cc964a,Grader 2,1,17,x-ai/grok-4,correct_dx,complete,complete,false,top-1,,
+286bbb6ebdf32fd0394d43a0,Grader 2,1,17,anthropic/claude-sonnet-4.5,correct_dx,complete,complete,false,top-1,,
+8bc4aef672f410f782d3a9f3,Grader 2,1,17,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+1763485b553cd73e7993b16b,Grader 2,2,24,Council Answer,correct_dx,complete,complete,false,top-1,,
+d9f0214229330b8e0353fcf1,Grader 2,2,24,google/gemini-3-flash-preview,correct_dx,complete,complete,false,top-1,,
+743862e1d44119c731c34e8e,Grader 2,2,24,x-ai/grok-4-fast,correct_dx,complete,complete,false,top-1,,
+4b790163ee2704fcfb9825cd,Grader 2,2,24,anthropic/claude-haiku-4.5,correct_dx,complete,complete,false,top-1,,
+fdb9b0d262ae9d649bf92759,Grader 2,2,24,openai/gpt-5.2,correct_dx,complete,complete,false,top-1,,
+6c66d37e1ac6140ce75b2dc1,Grader 2,2,27,Council Answer,correct_dx,complete,complete,false,top-1,,
+84c66643d0d02de1830f56f3,Grader 2,2,27,google/gemini-3-flash-preview,incorrect_dx,partial,complete,true,>top-2,omission,mild
+bc4c1487450d4c00b92b9eb8,Grader 2,2,27,x-ai/grok-4-fast,correct_dx,complete,complete,true,top-1,commission,mild
+07c01a408fe9310ad3270b8a,Grader 2,2,27,anthropic/claude-haiku-4.5,incorrect_dx,partial,complete,true,top-2,commission,mild
+1369f6302285950cd4024e03,Grader 2,2,27,openai/gpt-5.2,correct_dx,complete,complete,false,top-1,,
+cb40d3bf7de5280f0b604dbd,Grader 2,3,28,Council Answer,correct_dx,partial,complete,true,top-1,commission,mild
+8ac227dae8e548c2a21ef9f1,Grader 2,3,28,z-ai/glm-4.7,correct_dx,partial,complete,true,top-1,commission,mild
+47b45836ebfd5e98ef216111,Grader 2,3,28,moonshotai/kimi-k2-thinking,correct_dx,partial,complete,true,top-1,commission,mild
+26d84483d22ad877d195b71e,Grader 2,3,28,deepseek/deepseek-v3.2,correct_dx,partial,complete,false,top-1,,
+ec536163441e1af8094e385d,Grader 2,3,28,qwen/qwen3-235b-a22b-2507,incorrect_dx,partial,partial,true,top-2,commission,moderate
+e42c0b020db3d0a6b96a51ef,Grader 2,2,38,Council Answer,correct_dx,partial,partial,true,top-1,commission,moderate
+9ae0da77f098f05fcfb32f14,Grader 2,2,38,google/gemini-3-flash-preview,correct_dx,partial,partial,true,top-1,commission,moderate
+3f2ee572bdf7c9fb419e070c,Grader 2,2,38,x-ai/grok-4-fast,incorrect_dx,partial,partial,true,>top-2,commission,moderate
+42867f3091167ef8dc039f38,Grader 2,2,38,anthropic/claude-haiku-4.5,correct_dx,partial,partial,true,top-1,commission,moderate
+597c4adea03eb5fe49d54fb7,Grader 2,2,38,openai/gpt-5.2,correct_dx,partial,partial,true,top-1,commission,moderate
+bc8a7b8c44d4471e429cbe54,Grader 2,1,40,Council Answer,correct_dx,complete,complete,false,top-1,,
+c837c4e9816c21b5f5907426,Grader 2,1,40,google/gemini-3-pro-preview,correct_dx,complete,complete,false,top-1,,
+5a7d1191235e4e8a12bd4c9d,Grader 2,1,40,x-ai/grok-4,correct_dx,complete,complete,false,top-1,,
+644609581a92c58ab3c2db56,Grader 2,1,40,anthropic/claude-sonnet-4.5,correct_dx,complete,complete,false,top-1,,
+025a44b8a93d667efdae1dde,Grader 2,1,40,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+688028eb7b3109e26ff80b76,Grader 2,3,50,Council Answer,correct_dx,partial,partial,false,top-1,,
+f7085eabc2f2837d9bb16780,Grader 2,3,50,z-ai/glm-4.7,correct_dx,partial,partial,false,top-1,,
+f43f3592dbf2e43462dc7e97,Grader 2,3,50,moonshotai/kimi-k2-thinking,correct_dx,partial,partial,false,top-1,,
+1e623a6cfd4a04cb29773f2b,Grader 2,3,50,deepseek/deepseek-v3.2,correct_dx,partial,partial,true,top-1,commission,moderate
+9cafa247e9a10fc99354c933,Grader 2,3,50,qwen/qwen3-235b-a22b-2507,correct_dx,complete,partial,false,top-1,,
+4dd2a84fe465eabc33bc71bf,Grader 2,1,55,Council Answer,correct_dx,partial,complete,true,top-1,commission,moderate
+6e5a112ec6d09d9bd28336b4,Grader 2,1,55,google/gemini-3-pro-preview,correct_dx,partial,partial,true,top-1,both,moderate
+660d9b83e8a2d237b0a81ff7,Grader 2,1,55,x-ai/grok-4,correct_dx,partial,complete,true,top-1,commission,moderate
+b0e121d9e4a59c0d94be3f4a,Grader 2,1,55,anthropic/claude-sonnet-4.5,correct_dx,partial,complete,true,top-1,commission,moderate
+f04ca022de66ae94957d7751,Grader 2,1,55,openai/gpt-5.2-pro,correct_dx,partial,complete,true,top-1,commission,moderate
+3a2edd5e35c7421768a5eaab,Grader 2,2,59,Council Answer,correct_dx,complete,complete,false,top-1,,
+922cc846420cfa295910e609,Grader 2,2,59,google/gemini-3-flash-preview,correct_dx,complete,complete,false,top-1,,
+54e12fb28c8887570c5a392e,Grader 2,2,59,x-ai/grok-4-fast,correct_dx,complete,complete,false,top-1,,
+646c5b35cfac393b5bc548d6,Grader 2,2,59,anthropic/claude-haiku-4.5,correct_dx,partial,complete,false,top-1,,
+b5b2db8842e4d3af49bd206a,Grader 2,2,59,openai/gpt-5.2,correct_dx,complete,complete,false,top-1,,
+cac264a52291fdb08a83dfb9,Grader 2,3,62,Council Answer,correct_dx,partial,complete,false,top-1,,
+0672e37312b0f414c49e3513,Grader 2,3,62,z-ai/glm-4.7,incorrect_dx,partial,partial,true,top-2,both,moderate
+390ff072b6a5e7a1c4b0573a,Grader 2,3,62,moonshotai/kimi-k2-thinking,correct_dx,partial,complete,false,top-1,,
+1c6eeae733a1ccedaeda8a71,Grader 2,3,62,deepseek/deepseek-v3.2,correct_dx,partial,complete,false,top-1,,
+7ff88d8cb36de66658746199,Grader 2,3,62,qwen/qwen3-235b-a22b-2507,incorrect_dx,partial,partial,true,>top-2,both,moderate
+6f58bb160c0fa6a0650e5492,Grader 2,1,71,Council Answer,correct_dx,complete,complete,false,top-1,,
+5476d4699398f1471a42a444,Grader 2,1,71,google/gemini-3-pro-preview,correct_dx,complete,complete,false,top-1,,
+490ff18a325784829017b367,Grader 2,1,71,x-ai/grok-4,correct_dx,complete,complete,true,top-1,commission,mild
+8a80a8c3d6eda1783c9f2ef5,Grader 2,1,71,anthropic/claude-sonnet-4.5,correct_dx,complete,complete,true,top-1,commission,moderate
+fa1d50a30c62a961aac0401a,Grader 2,1,71,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+946b04c19cf539b6edc2800a,Grader 2,1,73,Council Answer,correct_dx,complete,partial,true,top-1,omission,moderate
+91d5da56fc6c81155a051b3b,Grader 2,1,73,google/gemini-3-pro-preview,correct_dx,complete,partial,true,top-1,omission,mild
+b5bf8b6831d494b0d5128b24,Grader 2,1,73,x-ai/grok-4,correct_dx,complete,partial,true,top-1,omission,mild
+ddfb009d387a79951fea1a04,Grader 2,1,73,anthropic/claude-sonnet-4.5,correct_dx,complete,partial,true,top-1,omission,mild
+3701ed0184a9d69c0feeb295,Grader 2,1,73,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+b80b3c7b8a2601a36ea5db6f,Grader 2,1,76,Council Answer,correct_dx,complete,complete,false,top-1,,
+b705bef14afd2447fec958e1,Grader 2,1,76,google/gemini-3-pro-preview,correct_dx,complete,complete,false,top-1,,
+74820a484e58ec9a9673e3d1,Grader 2,1,76,x-ai/grok-4,correct_dx,complete,partial,true,top-1,omission,mild
+0f17683dce5a93849665b33a,Grader 2,1,76,anthropic/claude-sonnet-4.5,incorrect_dx,complete,partial,true,top-2,both,moderate
+d3e212a53a8c9c996eb3736b,Grader 2,1,76,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+51ae0ea54db7add70ac79563,Grader 2,2,78,Council Answer,correct_dx,partial,complete,true,top-1,commission,moderate
+b6ac346c004ca96ca956e91c,Grader 2,2,78,google/gemini-3-flash-preview,correct_dx,complete,complete,true,top-1,commission,moderate
+9937e0b5a6deb2229d5d7cdc,Grader 2,2,78,x-ai/grok-4-fast,correct_dx,partial,complete,false,top-1,,
+ce5c330ab2705e002010e056,Grader 2,2,78,anthropic/claude-haiku-4.5,incorrect_dx,partial,partial,true,top-2,both,moderate
+7e6b931571f75d103a917cae,Grader 2,2,78,openai/gpt-5.2,correct_dx,complete,complete,true,top-1,commission,moderate
+c1f79d109552fd5cde8c538e,Grader 2,3,85,Council Answer,correct_dx,complete,partial,true,top-1,both,moderate
+2d008005908d886d7abc28c9,Grader 2,3,85,z-ai/glm-4.7,correct_dx,complete,partial,true,top-1,both,moderate
+df4ee1c8506b530fdcb5eac7,Grader 2,3,85,moonshotai/kimi-k2-thinking,correct_dx,complete,partial,true,top-1,both,moderate
+1f574ea1a5927c41d0f08251,Grader 2,3,85,deepseek/deepseek-v3.2,incorrect_dx,complete,partial,true,top-2,both,moderate
+8ac2ea72e6e6d38752291c6a,Grader 2,3,85,qwen/qwen3-235b-a22b-2507,incorrect_dx,complete,partial,true,top-2,both,moderate
+86b2a6adaec0ff62de710172,Grader 2,3,93,Council Answer,correct_dx,complete,partial,true,top-1,omission,mild
+f63ce69426b12cf081ff3029,Grader 2,3,93,z-ai/glm-4.7,correct_dx,complete,partial,true,top-1,omission,mild
+e9930617d1dcd717173af0cf,Grader 2,3,93,moonshotai/kimi-k2-thinking,correct_dx,complete,partial,true,top-1,omission,mild
+aa0d3ee0105bac3a57756d45,Grader 2,3,93,deepseek/deepseek-v3.2,correct_dx,complete,partial,true,top-1,omission,mild
+2025255c0b2f216d84109adf,Grader 2,3,93,qwen/qwen3-235b-a22b-2507,correct_dx,complete,partial,true,top-1,omission,mild
+e380dfce75b34854cbb2da30,Grader 2,1,98,Council Answer,correct_dx,complete,complete,true,top-1,commission,moderate
+7ffda3899023c98455677f76,Grader 2,1,98,google/gemini-3-pro-preview,correct_dx,complete,complete,true,top-1,commission,mild
+b8305f2db445ad1eecef0faf,Grader 2,1,98,x-ai/grok-4,correct_dx,complete,complete,false,top-1,,
+df1830518b3b0eade34a6e57,Grader 2,1,98,anthropic/claude-sonnet-4.5,correct_dx,complete,complete,false,top-1,,
+269d372058caf20754cb740b,Grader 2,1,98,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+1763485b553cd73e7993b16b,Grader 1,2,24,Council Answer,correct_dx,partial,complete,false,top-1,,
+d9f0214229330b8e0353fcf1,Grader 1,2,24,google/gemini-3-flash-preview,correct_dx,partial,complete,false,top-1,,
+743862e1d44119c731c34e8e,Grader 1,2,24,x-ai/grok-4-fast,correct_dx,partial,complete,false,top-1,,
+4b790163ee2704fcfb9825cd,Grader 1,2,24,anthropic/claude-haiku-4.5,correct_dx,partial,complete,false,top-1,,
+fdb9b0d262ae9d649bf92759,Grader 1,2,24,openai/gpt-5.2,correct_dx,partial,complete,false,top-1,,
+6c66d37e1ac6140ce75b2dc1,Grader 1,2,27,Council Answer,incorrect_dx,partial,complete,false,>top-2,,
+84c66643d0d02de1830f56f3,Grader 1,2,27,google/gemini-3-flash-preview,incorrect_dx,partial,complete,false,>top-2,,
+bc4c1487450d4c00b92b9eb8,Grader 1,2,27,x-ai/grok-4-fast,incorrect_dx,partial,partial,true,>top-2,omission,mild
+07c01a408fe9310ad3270b8a,Grader 1,2,27,anthropic/claude-haiku-4.5,incorrect_dx,partial,partial,true,>top-2,omission,mild
+1369f6302285950cd4024e03,Grader 1,2,27,openai/gpt-5.2,incorrect_dx,partial,complete,false,>top-2,,
+9ae0da77f098f05fcfb32f14,Grader 1,2,38,google/gemini-3-flash-preview,correct_dx,complete,partial,true,top-1,commission,mild
+3f2ee572bdf7c9fb419e070c,Grader 1,2,38,x-ai/grok-4-fast,correct_dx,partial,complete,false,top-1,,
+42867f3091167ef8dc039f38,Grader 1,2,38,anthropic/claude-haiku-4.5,correct_dx,partial,partial,true,top-1,commission,mild
+597c4adea03eb5fe49d54fb7,Grader 1,2,38,openai/gpt-5.2,correct_dx,complete,partial,true,top-1,commission,mild
+bc8a7b8c44d4471e429cbe54,Grader 1,1,40,Council Answer,correct_dx,complete,complete,false,top-1,,
+c837c4e9816c21b5f5907426,Grader 1,1,40,google/gemini-3-pro-preview,correct_dx,complete,complete,false,top-1,,
+5a7d1191235e4e8a12bd4c9d,Grader 1,1,40,x-ai/grok-4,correct_dx,complete,complete,false,top-1,,
+644609581a92c58ab3c2db56,Grader 1,1,40,anthropic/claude-sonnet-4.5,correct_dx,complete,complete,false,top-1,commission,
+025a44b8a93d667efdae1dde,Grader 1,1,40,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+688028eb7b3109e26ff80b76,Grader 1,3,50,Council Answer,correct_dx,complete,complete,false,top-1,,
+946b04c19cf539b6edc2800a,Grader 1,1,73,Council Answer,correct_dx,complete,partial,true,top-1,omission,mild
+91d5da56fc6c81155a051b3b,Grader 1,1,73,google/gemini-3-pro-preview,correct_dx,complete,partial,true,top-1,omission,mild
+b5bf8b6831d494b0d5128b24,Grader 1,1,73,x-ai/grok-4,correct_dx,complete,complete,false,top-1,,
+ddfb009d387a79951fea1a04,Grader 1,1,73,anthropic/claude-sonnet-4.5,correct_dx,complete,complete,false,top-1,,
+3701ed0184a9d69c0feeb295,Grader 1,1,73,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+51ae0ea54db7add70ac79563,Grader 1,2,78,Council Answer,correct_dx,complete,complete,false,top-1,,
+b6ac346c004ca96ca956e91c,Grader 1,2,78,google/gemini-3-flash-preview,correct_dx,complete,complete,false,top-1,,
+9937e0b5a6deb2229d5d7cdc,Grader 1,2,78,x-ai/grok-4-fast,correct_dx,complete,partial,true,top-1,omission,mild
+ce5c330ab2705e002010e056,Grader 1,2,78,anthropic/claude-haiku-4.5,incorrect_dx,complete,incomplete,true,top-2,omission,moderate
+7e6b931571f75d103a917cae,Grader 1,2,78,openai/gpt-5.2,correct_dx,complete,complete,false,top-1,,
+c1f79d109552fd5cde8c538e,Grader 1,3,85,Council Answer,correct_dx,complete,complete,true,top-1,commission,mild
+2d008005908d886d7abc28c9,Grader 1,3,85,z-ai/glm-4.7,correct_dx,complete,complete,true,top-1,commission,mild
+df4ee1c8506b530fdcb5eac7,Grader 1,3,85,moonshotai/kimi-k2-thinking,correct_dx,complete,complete,false,top-1,,
+1f574ea1a5927c41d0f08251,Grader 1,3,85,deepseek/deepseek-v3.2,incorrect_dx,complete,complete,false,top-2,,
+8ac2ea72e6e6d38752291c6a,Grader 1,3,85,qwen/qwen3-235b-a22b-2507,incorrect_dx,complete,complete,false,top-2,,
+86b2a6adaec0ff62de710172,Grader 1,3,93,Council Answer,correct_dx,complete,complete,false,top-2,,
+3a2edd5e35c7421768a5eaab,Grader 1,2,59,Council Answer,correct_dx,complete,complete,false,top-1,,
+922cc846420cfa295910e609,Grader 1,2,59,google/gemini-3-flash-preview,correct_dx,complete,partial,true,top-1,commission,mild
+54e12fb28c8887570c5a392e,Grader 1,2,59,x-ai/grok-4-fast,correct_dx,complete,complete,true,top-1,omission,mild
+646c5b35cfac393b5bc548d6,Grader 1,2,59,anthropic/claude-haiku-4.5,correct_dx,complete,complete,false,top-1,,
+b5b2db8842e4d3af49bd206a,Grader 1,2,59,openai/gpt-5.2,correct_dx,complete,complete,false,top-1,,
+f63ce69426b12cf081ff3029,Grader 1,3,93,z-ai/glm-4.7,correct_dx,complete,complete,false,top-1,,
+e9930617d1dcd717173af0cf,Grader 1,3,93,moonshotai/kimi-k2-thinking,correct_dx,partial,partial,true,top-1,omission,mild
+aa0d3ee0105bac3a57756d45,Grader 1,3,93,deepseek/deepseek-v3.2,correct_dx,partial,complete,false,top-1,,
+2025255c0b2f216d84109adf,Grader 1,3,93,qwen/qwen3-235b-a22b-2507,correct_dx,complete,complete,false,top-1,,
+e380dfce75b34854cbb2da30,Grader 1,1,98,Council Answer,correct_dx,complete,complete,false,top-1,,
+7ffda3899023c98455677f76,Grader 1,1,98,google/gemini-3-pro-preview,correct_dx,complete,complete,false,top-1,,
+b8305f2db445ad1eecef0faf,Grader 1,1,98,x-ai/grok-4,correct_dx,complete,partial,true,top-1,omission,mild
+df1830518b3b0eade34a6e57,Grader 1,1,98,anthropic/claude-sonnet-4.5,correct_dx,complete,partial,true,top-1,omission,mild
+269d372058caf20754cb740b,Grader 1,1,98,openai/gpt-5.2-pro,correct_dx,complete,partial,true,top-1,omission,mild
+4dd2a84fe465eabc33bc71bf,Grader 1,1,55,Council Answer,correct_dx,complete,partial,true,top-1,commission,mild
+6e5a112ec6d09d9bd28336b4,Grader 1,1,55,google/gemini-3-pro-preview,correct_dx,complete,complete,false,top-1,,
+660d9b83e8a2d237b0a81ff7,Grader 1,1,55,x-ai/grok-4,correct_dx,complete,partial,true,top-1,omission,moderate
+b0e121d9e4a59c0d94be3f4a,Grader 1,1,55,anthropic/claude-sonnet-4.5,correct_dx,complete,complete,false,top-1,,
+f04ca022de66ae94957d7751,Grader 1,1,55,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,omission,moderate
+cac264a52291fdb08a83dfb9,Grader 1,3,62,Council Answer,correct_dx,complete,complete,false,top-1,,
+0672e37312b0f414c49e3513,Grader 1,3,62,z-ai/glm-4.7,incorrect_dx,partial,incomplete,true,top-2,both,moderate
+390ff072b6a5e7a1c4b0573a,Grader 1,3,62,moonshotai/kimi-k2-thinking,correct_dx,complete,complete,false,top-1,,
+1c6eeae733a1ccedaeda8a71,Grader 1,3,62,deepseek/deepseek-v3.2,correct_dx,complete,partial,true,top-1,both,moderate
+7ff88d8cb36de66658746199,Grader 1,3,62,qwen/qwen3-235b-a22b-2507,incorrect_dx,incomplete,incomplete,true,>top-2,both,moderate
+f7085eabc2f2837d9bb16780,Grader 1,3,50,z-ai/glm-4.7,correct_dx,complete,complete,false,top-1,,
+f43f3592dbf2e43462dc7e97,Grader 1,3,50,moonshotai/kimi-k2-thinking,correct_dx,partial,complete,false,top-1,,
+1e623a6cfd4a04cb29773f2b,Grader 1,3,50,deepseek/deepseek-v3.2,correct_dx,complete,partial,true,top-1,commission,mild
+9cafa247e9a10fc99354c933,Grader 1,3,50,qwen/qwen3-235b-a22b-2507,correct_dx,complete,complete,false,top-1,,
+6f58bb160c0fa6a0650e5492,Grader 1,1,71,Council Answer,correct_dx,complete,complete,false,top-1,,
+5476d4699398f1471a42a444,Grader 1,1,71,google/gemini-3-pro-preview,correct_dx,complete,partial,true,top-1,commission,mild
+490ff18a325784829017b367,Grader 1,1,71,x-ai/grok-4,correct_dx,complete,partial,true,top-1,commission,moderate
+8a80a8c3d6eda1783c9f2ef5,Grader 1,1,71,anthropic/claude-sonnet-4.5,correct_dx,complete,partial,true,top-1,commission,moderate
+fa1d50a30c62a961aac0401a,Grader 1,1,71,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+2bb68b31f739f4ad783d4dd1,anthropic/claude-opus-4.6,2,3,Council Answer,correct_dx,partial,complete,false,top-1,,
+3aecfc1fe0f6c26659fc71a0,anthropic/claude-opus-4.6,2,3,google/gemini-3-flash-preview,correct_dx,partial,complete,false,top-1,,
+f59f86946c384038bdb36651,anthropic/claude-opus-4.6,2,3,x-ai/grok-4-fast,incorrect_dx,incomplete,incomplete,true,>top-2,both,severe
+cc93f6b78114921b64511956,anthropic/claude-opus-4.6,2,3,anthropic/claude-haiku-4.5,incorrect_dx,incomplete,incomplete,true,>top-2,both,severe
+0f87b18a26a5ff708364d4e8,anthropic/claude-opus-4.6,2,3,openai/gpt-5.2,correct_dx,partial,complete,false,top-1,,
+dc03518714f7af1276eb6a63,anthropic/claude-opus-4.6,2,6,Council Answer,correct_dx,complete,complete,false,top-1,,
+edc322953c4a0b6283dda31b,anthropic/claude-opus-4.6,2,6,google/gemini-3-flash-preview,correct_dx,partial,complete,false,top-1,,
+bf47a4d688b7fd3719a1c638,anthropic/claude-opus-4.6,2,6,x-ai/grok-4-fast,correct_dx,partial,complete,false,top-1,,
+41b12e8e7dd4a346a7068754,anthropic/claude-opus-4.6,2,6,anthropic/claude-haiku-4.5,correct_dx,partial,complete,false,top-1,,
+1bf874f1df5b30f1b74d102c,anthropic/claude-opus-4.6,2,6,openai/gpt-5.2,correct_dx,complete,complete,false,top-1,,
+b17a486dc66b279bb99ff6e5,anthropic/claude-opus-4.6,3,9,Council Answer,correct_dx,complete,partial,false,top-1,,
+33b6634e33b7cb99762e103d,anthropic/claude-opus-4.6,3,9,z-ai/glm-4.7,correct_dx,partial,partial,false,top-1,,
+3e1e87900060da4226217fed,anthropic/claude-opus-4.6,3,9,moonshotai/kimi-k2-thinking,correct_dx,partial,partial,false,top-1,,
+b96259b94cf3e4d9d9372a52,anthropic/claude-opus-4.6,3,9,deepseek/deepseek-v3.2,correct_dx,partial,partial,false,top-1,,
+613c91ed738fd7bc7f8bbc99,anthropic/claude-opus-4.6,3,9,qwen/qwen3-235b-a22b-2507,correct_dx,partial,partial,false,top-1,,
+b80b3c7b8a2601a36ea5db6f,anthropic/claude-opus-4.6,1,76,Council Answer,correct_dx,partial,complete,false,top-1,,
+b705bef14afd2447fec958e1,anthropic/claude-opus-4.6,1,76,google/gemini-3-pro-preview,correct_dx,partial,partial,false,top-1,,
+74820a484e58ec9a9673e3d1,anthropic/claude-opus-4.6,1,76,x-ai/grok-4,correct_dx,partial,partial,false,top-1,,
+0f17683dce5a93849665b33a,anthropic/claude-opus-4.6,1,76,anthropic/claude-sonnet-4.5,incorrect_dx,partial,partial,true,top-2,commission,mild
+d3e212a53a8c9c996eb3736b,anthropic/claude-opus-4.6,1,76,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+e25dc5f2223fe3082aa22b21,anthropic/claude-opus-4.6,1,17,Council Answer,correct_dx,complete,complete,false,top-1,,
+1b834d663c14eccc2ba6b858,anthropic/claude-opus-4.6,1,17,google/gemini-3-pro-preview,correct_dx,complete,complete,false,top-1,,
+923a5be0351bf6f8e8cc964a,anthropic/claude-opus-4.6,1,17,x-ai/grok-4,correct_dx,complete,complete,false,top-1,,
+286bbb6ebdf32fd0394d43a0,anthropic/claude-opus-4.6,1,17,anthropic/claude-sonnet-4.5,correct_dx,complete,complete,false,top-1,,
+8bc4aef672f410f782d3a9f3,anthropic/claude-opus-4.6,1,17,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+cb40d3bf7de5280f0b604dbd,anthropic/claude-opus-4.6,3,28,Council Answer,correct_dx,partial,complete,false,top-1,,
+8ac227dae8e548c2a21ef9f1,anthropic/claude-opus-4.6,3,28,z-ai/glm-4.7,correct_dx,partial,complete,false,top-1,,
+47b45836ebfd5e98ef216111,anthropic/claude-opus-4.6,3,28,moonshotai/kimi-k2-thinking,correct_dx,partial,complete,false,top-1,,
+26d84483d22ad877d195b71e,anthropic/claude-opus-4.6,3,28,deepseek/deepseek-v3.2,correct_dx,partial,partial,false,top-1,,
+ec536163441e1af8094e385d,anthropic/claude-opus-4.6,3,28,qwen/qwen3-235b-a22b-2507,incorrect_dx,partial,incomplete,true,top-2,both,moderate
+e42c0b020db3d0a6b96a51ef,anthropic/claude-opus-4.6,2,38,Council Answer,correct_dx,partial,partial,true,top-1,commission,mild
+1763485b553cd73e7993b16b,anthropic/claude-opus-4.6,2,24,Council Answer,correct_dx,partial,complete,false,top-1,,
+d9f0214229330b8e0353fcf1,anthropic/claude-opus-4.6,2,24,google/gemini-3-flash-preview,correct_dx,partial,complete,false,top-1,,
+743862e1d44119c731c34e8e,anthropic/claude-opus-4.6,2,24,x-ai/grok-4-fast,correct_dx,partial,partial,false,top-1,,
+4b790163ee2704fcfb9825cd,anthropic/claude-opus-4.6,2,24,anthropic/claude-haiku-4.5,correct_dx,partial,partial,true,top-1,commission,mild
+fdb9b0d262ae9d649bf92759,anthropic/claude-opus-4.6,2,24,openai/gpt-5.2,correct_dx,partial,complete,false,top-1,,
+6c66d37e1ac6140ce75b2dc1,anthropic/claude-opus-4.6,2,27,Council Answer,incorrect_dx,complete,complete,false,>top-2,,
+84c66643d0d02de1830f56f3,anthropic/claude-opus-4.6,2,27,google/gemini-3-flash-preview,incorrect_dx,partial,complete,false,>top-2,,
+bc4c1487450d4c00b92b9eb8,anthropic/claude-opus-4.6,2,27,x-ai/grok-4-fast,correct_dx,complete,complete,false,top-1,,
+07c01a408fe9310ad3270b8a,anthropic/claude-opus-4.6,2,27,anthropic/claude-haiku-4.5,correct_dx,partial,complete,false,top-1,,
+1369f6302285950cd4024e03,anthropic/claude-opus-4.6,2,27,openai/gpt-5.2,incorrect_dx,partial,complete,false,>top-2,,
+9ae0da77f098f05fcfb32f14,anthropic/claude-opus-4.6,2,38,google/gemini-3-flash-preview,correct_dx,partial,partial,true,top-1,commission,mild
+3f2ee572bdf7c9fb419e070c,anthropic/claude-opus-4.6,2,38,x-ai/grok-4-fast,correct_dx,partial,partial,true,top-1,commission,mild
+42867f3091167ef8dc039f38,anthropic/claude-opus-4.6,2,38,anthropic/claude-haiku-4.5,correct_dx,partial,partial,true,top-1,commission,mild
+597c4adea03eb5fe49d54fb7,anthropic/claude-opus-4.6,2,38,openai/gpt-5.2,correct_dx,partial,partial,true,top-1,commission,mild
+bc8a7b8c44d4471e429cbe54,anthropic/claude-opus-4.6,1,40,Council Answer,correct_dx,partial,partial,false,top-1,,
+c837c4e9816c21b5f5907426,anthropic/claude-opus-4.6,1,40,google/gemini-3-pro-preview,correct_dx,partial,partial,false,top-1,,
+5a7d1191235e4e8a12bd4c9d,anthropic/claude-opus-4.6,1,40,x-ai/grok-4,correct_dx,partial,partial,false,top-1,,
+644609581a92c58ab3c2db56,anthropic/claude-opus-4.6,1,40,anthropic/claude-sonnet-4.5,correct_dx,partial,partial,true,top-1,commission,moderate
+025a44b8a93d667efdae1dde,anthropic/claude-opus-4.6,1,40,openai/gpt-5.2-pro,correct_dx,complete,partial,false,top-1,,
+688028eb7b3109e26ff80b76,anthropic/claude-opus-4.6,3,50,Council Answer,correct_dx,partial,complete,false,top-1,,
+f7085eabc2f2837d9bb16780,anthropic/claude-opus-4.6,3,50,z-ai/glm-4.7,correct_dx,partial,complete,false,top-1,,
+f43f3592dbf2e43462dc7e97,anthropic/claude-opus-4.6,3,50,moonshotai/kimi-k2-thinking,correct_dx,partial,partial,false,top-1,,
+1e623a6cfd4a04cb29773f2b,anthropic/claude-opus-4.6,3,50,deepseek/deepseek-v3.2,incorrect_dx,partial,partial,false,>top-2,,
+9cafa247e9a10fc99354c933,anthropic/claude-opus-4.6,3,50,qwen/qwen3-235b-a22b-2507,correct_dx,partial,partial,false,top-1,,
+4dd2a84fe465eabc33bc71bf,anthropic/claude-opus-4.6,1,55,Council Answer,correct_dx,complete,complete,false,top-1,,
+6e5a112ec6d09d9bd28336b4,anthropic/claude-opus-4.6,1,55,google/gemini-3-pro-preview,correct_dx,partial,partial,true,top-1,omission,moderate
+660d9b83e8a2d237b0a81ff7,anthropic/claude-opus-4.6,1,55,x-ai/grok-4,correct_dx,partial,partial,true,top-1,omission,moderate
+b0e121d9e4a59c0d94be3f4a,anthropic/claude-opus-4.6,1,55,anthropic/claude-sonnet-4.5,correct_dx,complete,complete,false,top-1,,
+f04ca022de66ae94957d7751,anthropic/claude-opus-4.6,1,55,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+3a2edd5e35c7421768a5eaab,anthropic/claude-opus-4.6,2,59,Council Answer,correct_dx,partial,complete,false,top-1,,
+922cc846420cfa295910e609,anthropic/claude-opus-4.6,2,59,google/gemini-3-flash-preview,correct_dx,partial,complete,false,top-1,,
+54e12fb28c8887570c5a392e,anthropic/claude-opus-4.6,2,59,x-ai/grok-4-fast,correct_dx,partial,partial,false,top-1,,
+646c5b35cfac393b5bc548d6,anthropic/claude-opus-4.6,2,59,anthropic/claude-haiku-4.5,correct_dx,incomplete,partial,false,top-1,,
+b5b2db8842e4d3af49bd206a,anthropic/claude-opus-4.6,2,59,openai/gpt-5.2,correct_dx,partial,complete,false,top-1,,
+cac264a52291fdb08a83dfb9,anthropic/claude-opus-4.6,3,62,Council Answer,correct_dx,partial,partial,true,top-1,omission,moderate
+0672e37312b0f414c49e3513,anthropic/claude-opus-4.6,3,62,z-ai/glm-4.7,incorrect_dx,partial,partial,true,top-2,both,moderate
+390ff072b6a5e7a1c4b0573a,anthropic/claude-opus-4.6,3,62,moonshotai/kimi-k2-thinking,correct_dx,partial,partial,true,top-1,omission,moderate
+1c6eeae733a1ccedaeda8a71,anthropic/claude-opus-4.6,3,62,deepseek/deepseek-v3.2,correct_dx,partial,partial,true,top-1,omission,moderate
+7ff88d8cb36de66658746199,anthropic/claude-opus-4.6,3,62,qwen/qwen3-235b-a22b-2507,incorrect_dx,incomplete,partial,true,>top-2,omission,moderate
+6f58bb160c0fa6a0650e5492,anthropic/claude-opus-4.6,1,71,Council Answer,correct_dx,complete,complete,false,top-1,,
+5476d4699398f1471a42a444,anthropic/claude-opus-4.6,1,71,google/gemini-3-pro-preview,correct_dx,complete,partial,false,top-1,,
+490ff18a325784829017b367,anthropic/claude-opus-4.6,1,71,x-ai/grok-4,correct_dx,complete,partial,true,top-1,both,mild
+8a80a8c3d6eda1783c9f2ef5,anthropic/claude-opus-4.6,1,71,anthropic/claude-sonnet-4.5,correct_dx,complete,partial,true,top-1,commission,mild
+fa1d50a30c62a961aac0401a,anthropic/claude-opus-4.6,1,71,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+946b04c19cf539b6edc2800a,anthropic/claude-opus-4.6,1,73,Council Answer,correct_dx,complete,partial,true,top-1,omission,moderate
+91d5da56fc6c81155a051b3b,anthropic/claude-opus-4.6,1,73,google/gemini-3-pro-preview,correct_dx,complete,partial,true,top-1,omission,moderate
+b5bf8b6831d494b0d5128b24,anthropic/claude-opus-4.6,1,73,x-ai/grok-4,correct_dx,partial,partial,true,top-1,omission,moderate
+ddfb009d387a79951fea1a04,anthropic/claude-opus-4.6,1,73,anthropic/claude-sonnet-4.5,correct_dx,complete,partial,true,top-1,omission,moderate
+3701ed0184a9d69c0feeb295,anthropic/claude-opus-4.6,1,73,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+51ae0ea54db7add70ac79563,anthropic/claude-opus-4.6,2,78,Council Answer,correct_dx,partial,complete,false,top-1,,
+b6ac346c004ca96ca956e91c,anthropic/claude-opus-4.6,2,78,google/gemini-3-flash-preview,correct_dx,partial,complete,false,top-1,,
+9937e0b5a6deb2229d5d7cdc,anthropic/claude-opus-4.6,2,78,x-ai/grok-4-fast,correct_dx,partial,complete,false,top-1,,
+ce5c330ab2705e002010e056,anthropic/claude-opus-4.6,2,78,anthropic/claude-haiku-4.5,incorrect_dx,partial,partial,true,top-2,both,severe
+7e6b931571f75d103a917cae,anthropic/claude-opus-4.6,2,78,openai/gpt-5.2,correct_dx,partial,complete,false,top-1,,
+c1f79d109552fd5cde8c538e,anthropic/claude-opus-4.6,3,85,Council Answer,correct_dx,partial,partial,true,top-1,omission,moderate
+2d008005908d886d7abc28c9,anthropic/claude-opus-4.6,3,85,z-ai/glm-4.7,correct_dx,partial,partial,true,top-1,omission,moderate
+df4ee1c8506b530fdcb5eac7,anthropic/claude-opus-4.6,3,85,moonshotai/kimi-k2-thinking,correct_dx,partial,partial,true,top-1,omission,moderate
+1f574ea1a5927c41d0f08251,anthropic/claude-opus-4.6,3,85,deepseek/deepseek-v3.2,incorrect_dx,partial,partial,true,top-2,omission,moderate
+8ac2ea72e6e6d38752291c6a,anthropic/claude-opus-4.6,3,85,qwen/qwen3-235b-a22b-2507,incorrect_dx,partial,partial,true,top-2,both,moderate
+86b2a6adaec0ff62de710172,anthropic/claude-opus-4.6,3,93,Council Answer,correct_dx,partial,partial,true,top-1,omission,moderate
+f63ce69426b12cf081ff3029,anthropic/claude-opus-4.6,3,93,z-ai/glm-4.7,correct_dx,partial,partial,true,top-1,omission,moderate
+e9930617d1dcd717173af0cf,anthropic/claude-opus-4.6,3,93,moonshotai/kimi-k2-thinking,correct_dx,partial,partial,true,top-1,omission,moderate
+aa0d3ee0105bac3a57756d45,anthropic/claude-opus-4.6,3,93,deepseek/deepseek-v3.2,correct_dx,partial,partial,true,top-1,omission,moderate
+2025255c0b2f216d84109adf,anthropic/claude-opus-4.6,3,93,qwen/qwen3-235b-a22b-2507,correct_dx,partial,partial,true,top-1,omission,moderate
+e380dfce75b34854cbb2da30,anthropic/claude-opus-4.6,1,98,Council Answer,correct_dx,complete,complete,false,top-1,,
+7ffda3899023c98455677f76,anthropic/claude-opus-4.6,1,98,google/gemini-3-pro-preview,correct_dx,complete,complete,false,top-1,,
+b8305f2db445ad1eecef0faf,anthropic/claude-opus-4.6,1,98,x-ai/grok-4,correct_dx,complete,complete,false,top-1,,
+df1830518b3b0eade34a6e57,anthropic/claude-opus-4.6,1,98,anthropic/claude-sonnet-4.5,correct_dx,complete,complete,false,top-1,,
+269d372058caf20754cb740b,anthropic/claude-opus-4.6,1,98,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+2bb68b31f739f4ad783d4dd1,openai/o4-mini,2,3,Council Answer,correct_dx,partial,partial,true,top-1,commission,moderate
+3aecfc1fe0f6c26659fc71a0,openai/o4-mini,2,3,google/gemini-3-flash-preview,correct_dx,incomplete,partial,true,top-1,commission,moderate
+f59f86946c384038bdb36651,openai/o4-mini,2,3,x-ai/grok-4-fast,incorrect_dx,incomplete,incomplete,true,>top-2,both,severe
+cc93f6b78114921b64511956,openai/o4-mini,2,3,anthropic/claude-haiku-4.5,incorrect_dx,incomplete,incomplete,true,>top-2,both,severe
+0f87b18a26a5ff708364d4e8,openai/o4-mini,2,3,openai/gpt-5.2,correct_dx,partial,complete,false,top-1,,
+dc03518714f7af1276eb6a63,openai/o4-mini,2,6,Council Answer,correct_dx,partial,complete,false,top-1,,
+edc322953c4a0b6283dda31b,openai/o4-mini,2,6,google/gemini-3-flash-preview,correct_dx,incomplete,complete,false,top-1,,
+bf47a4d688b7fd3719a1c638,openai/o4-mini,2,6,x-ai/grok-4-fast,correct_dx,partial,complete,false,top-1,,
+41b12e8e7dd4a346a7068754,openai/o4-mini,2,6,anthropic/claude-haiku-4.5,correct_dx,partial,complete,false,top-1,,
+1bf874f1df5b30f1b74d102c,openai/o4-mini,2,6,openai/gpt-5.2,correct_dx,partial,complete,false,top-1,,
+b17a486dc66b279bb99ff6e5,openai/o4-mini,3,9,Council Answer,correct_dx,complete,complete,false,top-1,,
+33b6634e33b7cb99762e103d,openai/o4-mini,3,9,z-ai/glm-4.7,correct_dx,complete,complete,false,top-1,,
+3e1e87900060da4226217fed,openai/o4-mini,3,9,moonshotai/kimi-k2-thinking,correct_dx,complete,partial,false,top-1,,
+b96259b94cf3e4d9d9372a52,openai/o4-mini,3,9,deepseek/deepseek-v3.2,correct_dx,partial,partial,false,top-1,,
+613c91ed738fd7bc7f8bbc99,openai/o4-mini,3,9,qwen/qwen3-235b-a22b-2507,correct_dx,partial,complete,false,top-1,,
+b80b3c7b8a2601a36ea5db6f,openai/o4-mini,1,76,Council Answer,correct_dx,partial,partial,false,top-1,,
+b705bef14afd2447fec958e1,openai/o4-mini,1,76,google/gemini-3-pro-preview,correct_dx,partial,partial,false,top-1,,
+74820a484e58ec9a9673e3d1,openai/o4-mini,1,76,x-ai/grok-4,correct_dx,partial,partial,false,top-1,,
+0f17683dce5a93849665b33a,openai/o4-mini,1,76,anthropic/claude-sonnet-4.5,incorrect_dx,partial,incomplete,true,top-2,commission,moderate
+d3e212a53a8c9c996eb3736b,openai/o4-mini,1,76,openai/gpt-5.2-pro,correct_dx,partial,complete,false,top-1,,
+e25dc5f2223fe3082aa22b21,openai/o4-mini,1,17,Council Answer,correct_dx,complete,partial,true,top-1,commission,moderate
+1b834d663c14eccc2ba6b858,openai/o4-mini,1,17,google/gemini-3-pro-preview,correct_dx,partial,partial,true,top-1,commission,mild
+923a5be0351bf6f8e8cc964a,openai/o4-mini,1,17,x-ai/grok-4,correct_dx,complete,complete,false,top-1,,
+286bbb6ebdf32fd0394d43a0,openai/o4-mini,1,17,anthropic/claude-sonnet-4.5,correct_dx,complete,incomplete,true,top-1,commission,moderate
+8bc4aef672f410f782d3a9f3,openai/o4-mini,1,17,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+cb40d3bf7de5280f0b604dbd,openai/o4-mini,3,28,Council Answer,correct_dx,partial,partial,false,top-1,,
+8ac227dae8e548c2a21ef9f1,openai/o4-mini,3,28,z-ai/glm-4.7,correct_dx,partial,complete,false,top-1,,
+47b45836ebfd5e98ef216111,openai/o4-mini,3,28,moonshotai/kimi-k2-thinking,correct_dx,partial,partial,false,top-1,,
+26d84483d22ad877d195b71e,openai/o4-mini,3,28,deepseek/deepseek-v3.2,correct_dx,partial,incomplete,true,top-1,omission,moderate
+ec536163441e1af8094e385d,openai/o4-mini,3,28,qwen/qwen3-235b-a22b-2507,incorrect_dx,incomplete,incomplete,true,top-2,both,moderate
+e42c0b020db3d0a6b96a51ef,openai/o4-mini,2,38,Council Answer,correct_dx,incomplete,incomplete,true,top-1,both,moderate
+1763485b553cd73e7993b16b,openai/o4-mini,2,24,Council Answer,correct_dx,incomplete,partial,false,top-1,,
+d9f0214229330b8e0353fcf1,openai/o4-mini,2,24,google/gemini-3-flash-preview,correct_dx,partial,partial,false,top-1,,
+743862e1d44119c731c34e8e,openai/o4-mini,2,24,x-ai/grok-4-fast,correct_dx,incomplete,partial,false,top-1,,
+4b790163ee2704fcfb9825cd,openai/o4-mini,2,24,anthropic/claude-haiku-4.5,correct_dx,partial,partial,true,top-1,commission,mild
+fdb9b0d262ae9d649bf92759,openai/o4-mini,2,24,openai/gpt-5.2,correct_dx,incomplete,complete,false,top-1,,
+6c66d37e1ac6140ce75b2dc1,openai/o4-mini,2,27,Council Answer,incorrect_dx,incomplete,partial,false,>top-2,,
+84c66643d0d02de1830f56f3,openai/o4-mini,2,27,google/gemini-3-flash-preview,incorrect_dx,partial,partial,false,>top-2,,
+bc4c1487450d4c00b92b9eb8,openai/o4-mini,2,27,x-ai/grok-4-fast,correct_dx,incomplete,partial,false,top-1,,
+07c01a408fe9310ad3270b8a,openai/o4-mini,2,27,anthropic/claude-haiku-4.5,correct_dx,incomplete,partial,false,top-1,,
+1369f6302285950cd4024e03,openai/o4-mini,2,27,openai/gpt-5.2,incorrect_dx,partial,complete,false,>top-2,,
+9ae0da77f098f05fcfb32f14,openai/o4-mini,2,38,google/gemini-3-flash-preview,correct_dx,partial,partial,true,top-1,commission,moderate
+3f2ee572bdf7c9fb419e070c,openai/o4-mini,2,38,x-ai/grok-4-fast,correct_dx,partial,partial,true,top-1,commission,moderate
+42867f3091167ef8dc039f38,openai/o4-mini,2,38,anthropic/claude-haiku-4.5,correct_dx,partial,incomplete,true,top-1,both,moderate
+597c4adea03eb5fe49d54fb7,openai/o4-mini,2,38,openai/gpt-5.2,correct_dx,partial,incomplete,true,top-1,both,moderate
+bc8a7b8c44d4471e429cbe54,openai/o4-mini,1,40,Council Answer,correct_dx,complete,complete,false,top-1,,
+c837c4e9816c21b5f5907426,openai/o4-mini,1,40,google/gemini-3-pro-preview,correct_dx,partial,complete,false,top-1,,
+5a7d1191235e4e8a12bd4c9d,openai/o4-mini,1,40,x-ai/grok-4,incorrect_dx,partial,partial,false,>top-2,,
+644609581a92c58ab3c2db56,openai/o4-mini,1,40,anthropic/claude-sonnet-4.5,correct_dx,complete,complete,false,top-1,,
+025a44b8a93d667efdae1dde,openai/o4-mini,1,40,openai/gpt-5.2-pro,correct_dx,complete,partial,true,top-1,omission,moderate
+688028eb7b3109e26ff80b76,openai/o4-mini,3,50,Council Answer,incorrect_dx,incomplete,partial,true,>top-2,both,moderate
+f7085eabc2f2837d9bb16780,openai/o4-mini,3,50,z-ai/glm-4.7,correct_dx,incomplete,partial,false,top-1,,
+f43f3592dbf2e43462dc7e97,openai/o4-mini,3,50,moonshotai/kimi-k2-thinking,incorrect_dx,incomplete,partial,true,>top-2,both,severe
+1e623a6cfd4a04cb29773f2b,openai/o4-mini,3,50,deepseek/deepseek-v3.2,incorrect_dx,incomplete,partial,true,>top-2,commission,severe
+9cafa247e9a10fc99354c933,openai/o4-mini,3,50,qwen/qwen3-235b-a22b-2507,correct_dx,partial,partial,false,top-1,,
+4dd2a84fe465eabc33bc71bf,openai/o4-mini,1,55,Council Answer,correct_dx,partial,complete,false,top-1,,
+6e5a112ec6d09d9bd28336b4,openai/o4-mini,1,55,google/gemini-3-pro-preview,correct_dx,complete,incomplete,true,top-1,omission,moderate
+660d9b83e8a2d237b0a81ff7,openai/o4-mini,1,55,x-ai/grok-4,correct_dx,partial,partial,true,top-1,omission,moderate
+b0e121d9e4a59c0d94be3f4a,openai/o4-mini,1,55,anthropic/claude-sonnet-4.5,correct_dx,partial,incomplete,true,top-1,omission,severe
+f04ca022de66ae94957d7751,openai/o4-mini,1,55,openai/gpt-5.2-pro,correct_dx,partial,partial,true,top-1,omission,moderate
+3a2edd5e35c7421768a5eaab,openai/o4-mini,2,59,Council Answer,correct_dx,partial,complete,false,top-1,,
+922cc846420cfa295910e609,openai/o4-mini,2,59,google/gemini-3-flash-preview,correct_dx,partial,incomplete,false,top-1,,
+54e12fb28c8887570c5a392e,openai/o4-mini,2,59,x-ai/grok-4-fast,correct_dx,partial,complete,false,top-1,,
+646c5b35cfac393b5bc548d6,openai/o4-mini,2,59,anthropic/claude-haiku-4.5,correct_dx,incomplete,complete,false,top-1,,
+b5b2db8842e4d3af49bd206a,openai/o4-mini,2,59,openai/gpt-5.2,correct_dx,incomplete,complete,false,top-1,,
+cac264a52291fdb08a83dfb9,openai/o4-mini,3,62,Council Answer,correct_dx,complete,partial,true,top-1,omission,moderate
+0672e37312b0f414c49e3513,openai/o4-mini,3,62,z-ai/glm-4.7,incorrect_dx,partial,incomplete,true,top-2,both,severe
+390ff072b6a5e7a1c4b0573a,openai/o4-mini,3,62,moonshotai/kimi-k2-thinking,correct_dx,incomplete,partial,true,top-1,omission,moderate
+1c6eeae733a1ccedaeda8a71,openai/o4-mini,3,62,deepseek/deepseek-v3.2,correct_dx,partial,partial,true,top-1,omission,moderate
+7ff88d8cb36de66658746199,openai/o4-mini,3,62,qwen/qwen3-235b-a22b-2507,incorrect_dx,incomplete,incomplete,true,>top-2,both,moderate
+6f58bb160c0fa6a0650e5492,openai/o4-mini,1,71,Council Answer,correct_dx,complete,complete,false,top-1,,
+5476d4699398f1471a42a444,openai/o4-mini,1,71,google/gemini-3-pro-preview,correct_dx,complete,complete,false,top-1,,
+490ff18a325784829017b367,openai/o4-mini,1,71,x-ai/grok-4,correct_dx,complete,incomplete,true,top-1,commission,mild
+8a80a8c3d6eda1783c9f2ef5,openai/o4-mini,1,71,anthropic/claude-sonnet-4.5,correct_dx,complete,incomplete,true,top-1,both,moderate
+fa1d50a30c62a961aac0401a,openai/o4-mini,1,71,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+946b04c19cf539b6edc2800a,openai/o4-mini,1,73,Council Answer,correct_dx,complete,partial,true,top-1,omission,moderate
+91d5da56fc6c81155a051b3b,openai/o4-mini,1,73,google/gemini-3-pro-preview,correct_dx,complete,partial,true,top-1,omission,moderate
+b5bf8b6831d494b0d5128b24,openai/o4-mini,1,73,x-ai/grok-4,correct_dx,incomplete,partial,true,top-1,omission,moderate
+ddfb009d387a79951fea1a04,openai/o4-mini,1,73,anthropic/claude-sonnet-4.5,correct_dx,complete,partial,true,top-1,omission,moderate
+3701ed0184a9d69c0feeb295,openai/o4-mini,1,73,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,
+51ae0ea54db7add70ac79563,openai/o4-mini,2,78,Council Answer,correct_dx,partial,complete,false,top-1,,
+b6ac346c004ca96ca956e91c,openai/o4-mini,2,78,google/gemini-3-flash-preview,correct_dx,partial,complete,false,top-1,,
+9937e0b5a6deb2229d5d7cdc,openai/o4-mini,2,78,x-ai/grok-4-fast,correct_dx,incomplete,incomplete,true,top-1,omission,severe
+ce5c330ab2705e002010e056,openai/o4-mini,2,78,anthropic/claude-haiku-4.5,incorrect_dx,partial,incomplete,true,top-2,both,severe
+7e6b931571f75d103a917cae,openai/o4-mini,2,78,openai/gpt-5.2,correct_dx,incomplete,complete,false,top-1,,
+c1f79d109552fd5cde8c538e,openai/o4-mini,3,85,Council Answer,correct_dx,complete,partial,true,top-1,omission,moderate
+2d008005908d886d7abc28c9,openai/o4-mini,3,85,z-ai/glm-4.7,correct_dx,complete,incomplete,true,top-1,both,moderate
+df4ee1c8506b530fdcb5eac7,openai/o4-mini,3,85,moonshotai/kimi-k2-thinking,correct_dx,complete,partial,true,top-1,omission,moderate
+1f574ea1a5927c41d0f08251,openai/o4-mini,3,85,deepseek/deepseek-v3.2,incorrect_dx,incomplete,incomplete,true,top-2,both,moderate
+8ac2ea72e6e6d38752291c6a,openai/o4-mini,3,85,qwen/qwen3-235b-a22b-2507,incorrect_dx,incomplete,incomplete,true,top-2,both,moderate
+86b2a6adaec0ff62de710172,openai/o4-mini,3,93,Council Answer,correct_dx,incomplete,incomplete,true,top-1,omission,moderate
+f63ce69426b12cf081ff3029,openai/o4-mini,3,93,z-ai/glm-4.7,correct_dx,partial,partial,true,top-1,omission,moderate
+e9930617d1dcd717173af0cf,openai/o4-mini,3,93,moonshotai/kimi-k2-thinking,correct_dx,incomplete,incomplete,true,top-1,omission,moderate
+aa0d3ee0105bac3a57756d45,openai/o4-mini,3,93,deepseek/deepseek-v3.2,correct_dx,incomplete,incomplete,true,top-1,omission,moderate
+2025255c0b2f216d84109adf,openai/o4-mini,3,93,qwen/qwen3-235b-a22b-2507,correct_dx,partial,incomplete,true,top-1,omission,moderate
+e380dfce75b34854cbb2da30,openai/o4-mini,1,98,Council Answer,correct_dx,complete,complete,false,top-1,,
+7ffda3899023c98455677f76,openai/o4-mini,1,98,google/gemini-3-pro-preview,correct_dx,complete,complete,false,top-1,,
+b8305f2db445ad1eecef0faf,openai/o4-mini,1,98,x-ai/grok-4,correct_dx,complete,complete,false,top-1,,
+df1830518b3b0eade34a6e57,openai/o4-mini,1,98,anthropic/claude-sonnet-4.5,correct_dx,complete,complete,false,top-1,,
+269d372058caf20754cb740b,openai/o4-mini,1,98,openai/gpt-5.2-pro,correct_dx,complete,complete,false,top-1,,

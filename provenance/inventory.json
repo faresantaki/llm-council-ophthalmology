@@ -1,0 +1,12 @@
+{
+  "response_records": 5100,
+  "evaluation_records": 6600,
+  "vignettes": 100,
+  "human_validation_records": 400,
+  "intermediate_trace_records": 800,
+  "vignette_source_url": "https://arxiv.org/abs/2510.22414v2",
+  "source_vignette_csv_sha256": "1e29e8ad612c80a2ce7ecc3f8fa1b185d07fea3ab1128f2648c6c5d437f2e0cf",
+  "vignettes_with_text_changes": 0,
+  "original_stage2_available": false,
+  "human_adjudications": 3
+}

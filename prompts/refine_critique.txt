@@ -1,0 +1,7 @@
+Review this proposed ophthalmology answer for diagnostic mistakes, missing important alternatives, unsafe recommendations, and missing critical management actions. Explain the corrections needed. You have no reference answer.
+
+Original question:
+{{query}}
+
+Proposed answer:
+{{answer}}

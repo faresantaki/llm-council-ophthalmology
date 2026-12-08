@@ -1,0 +1,57 @@
+{
+  "experiment": "original",
+  "tiers": {
+    "1": {
+      "label": "Group 1 \u2013 Flagship Proprietary",
+      "short": "Flagship",
+      "models": [
+        "google/gemini-3-pro-preview",
+        "x-ai/grok-4",
+        "anthropic/claude-sonnet-4.5",
+        "openai/gpt-5.2-pro"
+      ]
+    },
+    "2": {
+      "label": "Group 2 \u2013 Fast Proprietary",
+      "short": "Fast",
+      "models": [
+        "google/gemini-3-flash-preview",
+        "x-ai/grok-4-fast",
+        "anthropic/claude-haiku-4.5",
+        "openai/gpt-5.2"
+      ]
+    },
+    "3": {
+      "label": "Group 3 \u2013 Open Models",
+      "short": "Open",
+      "models": [
+        "z-ai/glm-4.7",
+        "moonshotai/kimi-k2-thinking",
+        "deepseek/deepseek-v3.2",
+        "qwen/qwen3-235b-a22b-2507"
+      ]
+    }
+  },
+  "generation": {
+    "temperature": 1.0,
+    "top_p": 1.0
+  },
+  "primary_judge": "anthropic/claude-opus-4.6",
+  "sensitivity_judge": "openai/o4-mini",
+  "generation_request_count_by_protocol": 2700,
+  "case_count": 100,
+  "response_count": 1500,
+  "judge_parameters": {
+    "anthropic/claude-opus-4.6": {
+      "temperature": 0,
+      "max_tokens": 2048
+    },
+    "openai/o4-mini": {
+      "temperature": "not supplied",
+      "max_tokens": 16384
+    }
+  },
+  "judge_parameters_source": "Study evaluation script",
+  "generation_settings_source": "Reported primary-evaluation protocol",
+  "generation_request_payloads_available": false
+}

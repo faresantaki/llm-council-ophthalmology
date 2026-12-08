@@ -1,0 +1,358 @@
+[
+  {
+    "experiment": "reproducibility_architecture",
+    "groups": {
+      "3": {
+        "label": "Open",
+        "members": [
+          "z-ai/glm-4.7",
+          "moonshotai/kimi-k2-thinking",
+          "deepseek/deepseek-v3.2",
+          "qwen/qwen3-235b-a22b-2507"
+        ],
+        "chair": "z-ai/glm-4.7"
+      }
+    },
+    "generation": {
+      "temperature": 1.0,
+      "top_p": 1.0
+    },
+    "model_overrides": {},
+    "provider": {
+      "require_parameters": true
+    },
+    "judges": {
+      "anthropic/claude-opus-4.6": {
+        "temperature": 0,
+        "max_tokens": 2048
+      }
+    },
+    "repeats": 3,
+    "seed": null,
+    "randomize_labels": true,
+    "rotate_chairs": true,
+    "chairless": true,
+    "baseline_models": {
+      "3": "moonshotai/kimi-k2-thinking"
+    },
+    "baselines": [],
+    "self_consistency_paths": 9,
+    "self_refine_rounds": 4,
+    "diagnosis_aliases": {},
+    "chair_anonymized": true,
+    "ablation_runs": [
+      3
+    ],
+    "analysis_design": "reproducibility_and_chair_rotation",
+    "generation_provider": {
+      "require_parameters": true,
+      "sort": "throughput",
+      "allow_fallbacks": true
+    },
+    "generation_routing_variant": "nitro",
+    "judge_deduplicate_identical_responses": true,
+    "judge_parameters": {
+      "temperature": 0,
+      "max_tokens": 2048
+    },
+    "seed_note": "Seed controls local ordering and response labels, not model sampling.",
+    "routing_note": "Observed request parameters: reproducibility_architecture_observed_request_settings.json",
+    "prompt_files": {
+      "generation": "../prompts/stage1.txt",
+      "judge": "../prompts/judge.txt",
+      "peer_review": "../prompts/stage2.txt",
+      "synthesis": "../prompts/stage3.txt"
+    }
+  },
+  {
+    "experiment": "temperature_0",
+    "groups": {
+      "3": {
+        "label": "Open",
+        "members": [
+          "z-ai/glm-4.7",
+          "moonshotai/kimi-k2-thinking",
+          "deepseek/deepseek-v3.2",
+          "qwen/qwen3-235b-a22b-2507"
+        ],
+        "chair": "z-ai/glm-4.7"
+      }
+    },
+    "generation": {
+      "temperature": 0,
+      "top_p": 1.0
+    },
+    "model_overrides": {},
+    "provider": {
+      "require_parameters": true
+    },
+    "judges": {
+      "anthropic/claude-opus-4.6": {
+        "temperature": 0,
+        "max_tokens": 2048
+      }
+    },
+    "repeats": 1,
+    "seed": null,
+    "randomize_labels": true,
+    "rotate_chairs": false,
+    "chairless": false,
+    "baseline_models": {
+      "3": "moonshotai/kimi-k2-thinking"
+    },
+    "baselines": [],
+    "self_consistency_paths": 9,
+    "self_refine_rounds": 4,
+    "diagnosis_aliases": {},
+    "chair_anonymized": true,
+    "analysis_design": "temperature_sensitivity",
+    "generation_provider": {
+      "require_parameters": true,
+      "sort": "throughput",
+      "allow_fallbacks": true
+    },
+    "generation_routing_variant": "nitro",
+    "judge_deduplicate_identical_responses": true,
+    "judge_parameters": {
+      "temperature": 0,
+      "max_tokens": 2048
+    },
+    "seed_note": "Seed controls local ordering and response labels, not model sampling.",
+    "routing_note": "Observed request parameters: temperature_0_observed_request_settings.json",
+    "prompt_files": {
+      "generation": "../prompts/stage1.txt",
+      "judge": "../prompts/judge.txt",
+      "peer_review": "../prompts/stage2.txt",
+      "synthesis": "../prompts/stage3.txt"
+    }
+  },
+  {
+    "experiment": "temperature_03",
+    "groups": {
+      "3": {
+        "label": "Open",
+        "members": [
+          "z-ai/glm-4.7",
+          "moonshotai/kimi-k2-thinking",
+          "deepseek/deepseek-v3.2",
+          "qwen/qwen3-235b-a22b-2507"
+        ],
+        "chair": "z-ai/glm-4.7"
+      }
+    },
+    "generation": {
+      "temperature": 0.3,
+      "top_p": 1.0
+    },
+    "model_overrides": {},
+    "provider": {
+      "require_parameters": true
+    },
+    "judges": {
+      "anthropic/claude-opus-4.6": {
+        "temperature": 0,
+        "max_tokens": 2048
+      }
+    },
+    "repeats": 1,
+    "seed": null,
+    "randomize_labels": true,
+    "rotate_chairs": false,
+    "chairless": false,
+    "baseline_models": {
+      "3": "moonshotai/kimi-k2-thinking"
+    },
+    "baselines": [],
+    "self_consistency_paths": 9,
+    "self_refine_rounds": 4,
+    "diagnosis_aliases": {},
+    "chair_anonymized": true,
+    "analysis_design": "temperature_sensitivity",
+    "generation_provider": {
+      "require_parameters": true,
+      "sort": "throughput",
+      "allow_fallbacks": true
+    },
+    "generation_routing_variant": "nitro",
+    "judge_deduplicate_identical_responses": true,
+    "judge_parameters": {
+      "temperature": 0,
+      "max_tokens": 2048
+    },
+    "seed_note": "Seed controls local ordering and response labels, not model sampling.",
+    "routing_note": "Observed request parameters: temperature_03_observed_request_settings.json",
+    "prompt_files": {
+      "generation": "../prompts/stage1.txt",
+      "judge": "../prompts/judge.txt",
+      "peer_review": "../prompts/stage2.txt",
+      "synthesis": "../prompts/stage3.txt"
+    }
+  },
+  {
+    "experiment": "temperature_07",
+    "groups": {
+      "3": {
+        "label": "Open",
+        "members": [
+          "z-ai/glm-4.7",
+          "moonshotai/kimi-k2-thinking",
+          "deepseek/deepseek-v3.2",
+          "qwen/qwen3-235b-a22b-2507"
+        ],
+        "chair": "z-ai/glm-4.7"
+      }
+    },
+    "generation": {
+      "temperature": 0.7,
+      "top_p": 1.0
+    },
+    "model_overrides": {},
+    "provider": {
+      "require_parameters": true
+    },
+    "judges": {
+      "anthropic/claude-opus-4.6": {
+        "temperature": 0,
+        "max_tokens": 2048
+      }
+    },
+    "repeats": 1,
+    "seed": null,
+    "randomize_labels": true,
+    "rotate_chairs": false,
+    "chairless": false,
+    "baseline_models": {
+      "3": "moonshotai/kimi-k2-thinking"
+    },
+    "baselines": [],
+    "self_consistency_paths": 9,
+    "self_refine_rounds": 4,
+    "diagnosis_aliases": {},
+    "chair_anonymized": true,
+    "analysis_design": "temperature_sensitivity",
+    "generation_provider": {
+      "require_parameters": true,
+      "sort": "throughput",
+      "allow_fallbacks": true
+    },
+    "generation_routing_variant": "nitro",
+    "judge_deduplicate_identical_responses": true,
+    "judge_parameters": {
+      "temperature": 0,
+      "max_tokens": 2048
+    },
+    "seed_note": "Seed controls local ordering and response labels, not model sampling.",
+    "routing_note": "Observed request parameters: temperature_07_observed_request_settings.json",
+    "prompt_files": {
+      "generation": "../prompts/stage1.txt",
+      "judge": "../prompts/judge.txt",
+      "peer_review": "../prompts/stage2.txt",
+      "synthesis": "../prompts/stage3.txt"
+    }
+  },
+  {
+    "experiment": "kimi_baselines",
+    "groups": {
+      "3": {
+        "label": "Open",
+        "members": [
+          "z-ai/glm-4.7",
+          "moonshotai/kimi-k2-thinking",
+          "deepseek/deepseek-v3.2",
+          "qwen/qwen3-235b-a22b-2507"
+        ],
+        "chair": "z-ai/glm-4.7"
+      }
+    },
+    "generation": {
+      "temperature": 1.0,
+      "top_p": 1.0
+    },
+    "model_overrides": {},
+    "provider": {
+      "require_parameters": true
+    },
+    "judges": {
+      "anthropic/claude-opus-4.6": {
+        "temperature": 0,
+        "max_tokens": 2048
+      }
+    },
+    "repeats": 1,
+    "seed": null,
+    "randomize_labels": true,
+    "rotate_chairs": false,
+    "chairless": false,
+    "baseline_models": {
+      "3": "moonshotai/kimi-k2-thinking"
+    },
+    "baselines": [
+      "self_consistency",
+      "self_refine"
+    ],
+    "self_consistency_paths": 9,
+    "self_refine_rounds": 4,
+    "diagnosis_aliases": {
+      "arn": "acute retinal necrosis",
+      "pvd": "posterior vitreous detachment",
+      "crao": "central retinal artery occlusion",
+      "brao": "branch retinal artery occlusion",
+      "crvo": "central retinal vein occlusion",
+      "brvo": "branch retinal vein occlusion",
+      "gca": "giant cell arteritis",
+      "poag": "primary open angle glaucoma",
+      "pacg": "primary angle closure glaucoma",
+      "iih": "idiopathic intracranial hypertension",
+      "cmv retinitis": "cytomegalovirus retinitis",
+      "naion": "nonarteritic anterior ischemic optic neuropathy",
+      "non arteritic anterior ischemic optic neuropathy": "nonarteritic anterior ischemic optic neuropathy",
+      "acute retinal necrosis arn": "acute retinal necrosis",
+      "arn acute retinal necrosis": "acute retinal necrosis",
+      "posterior vitreous detachment pvd": "posterior vitreous detachment",
+      "pvd posterior vitreous detachment": "posterior vitreous detachment",
+      "central retinal artery occlusion crao": "central retinal artery occlusion",
+      "crao central retinal artery occlusion": "central retinal artery occlusion",
+      "branch retinal artery occlusion brao": "branch retinal artery occlusion",
+      "brao branch retinal artery occlusion": "branch retinal artery occlusion",
+      "central retinal vein occlusion crvo": "central retinal vein occlusion",
+      "crvo central retinal vein occlusion": "central retinal vein occlusion",
+      "branch retinal vein occlusion brvo": "branch retinal vein occlusion",
+      "brvo branch retinal vein occlusion": "branch retinal vein occlusion",
+      "giant cell arteritis gca": "giant cell arteritis",
+      "gca giant cell arteritis": "giant cell arteritis",
+      "primary open angle glaucoma poag": "primary open angle glaucoma",
+      "poag primary open angle glaucoma": "primary open angle glaucoma",
+      "primary angle closure glaucoma pacg": "primary angle closure glaucoma",
+      "pacg primary angle closure glaucoma": "primary angle closure glaucoma",
+      "idiopathic intracranial hypertension iih": "idiopathic intracranial hypertension",
+      "iih idiopathic intracranial hypertension": "idiopathic intracranial hypertension",
+      "cytomegalovirus retinitis cmv retinitis": "cytomegalovirus retinitis",
+      "cmv retinitis cytomegalovirus retinitis": "cytomegalovirus retinitis",
+      "nonarteritic anterior ischemic optic neuropathy naion": "nonarteritic anterior ischemic optic neuropathy",
+      "naion nonarteritic anterior ischemic optic neuropathy": "nonarteritic anterior ischemic optic neuropathy",
+      "nonarteritic anterior ischemic optic neuropathy non arteritic anterior ischemic optic neuropathy": "nonarteritic anterior ischemic optic neuropathy",
+      "non arteritic anterior ischemic optic neuropathy nonarteritic anterior ischemic optic neuropathy": "nonarteritic anterior ischemic optic neuropathy"
+    },
+    "chair_anonymized": true,
+    "analysis_design": "kimi_single_model_baselines",
+    "generation_provider": {
+      "require_parameters": true,
+      "sort": "throughput",
+      "allow_fallbacks": true
+    },
+    "generation_routing_variant": "nitro",
+    "judge_deduplicate_identical_responses": true,
+    "judge_parameters": {
+      "temperature": 0,
+      "max_tokens": 2048
+    },
+    "seed_note": "Seed controls local ordering and response labels, not model sampling.",
+    "routing_note": "Observed request parameters: kimi_baselines_observed_request_settings.json",
+    "prompt_files": {
+      "generation": "../prompts/stage1.txt",
+      "judge": "../prompts/judge.txt",
+      "critique": "../prompts/refine_critique.txt",
+      "refinement": "../prompts/refine_revision.txt"
+    }
+  }
+]

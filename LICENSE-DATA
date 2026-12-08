@@ -1,0 +1,30 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+SPDX-License-Identifier: CC-BY-4.0
+
+Copyright (c) 2026 Fares Antaki and contributors
+
+The study-authored data, model-response collection, evaluation scores,
+annotations, prompts, experiment configurations, figures, numerical reference
+tables, provenance records and repository documentation are licensed under
+Creative Commons Attribution 4.0 International, except where otherwise noted.
+
+The full license terms are incorporated by reference and available at:
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+License overview:
+https://creativecommons.org/licenses/by/4.0/
+
+Attribute Fares Antaki and contributors and the study:
+"Deliberative multi-agent large language models improve clinical reasoning
+in ophthalmology". Retain the license notice and identify changes when
+redistributing modified material.
+
+Clinical vignettes and reference narratives are attributed to Sevgi et al.,
+"Complementary Human-AI Clinical Reasoning in Ophthalmology",
+arXiv:2510.22414v2, https://doi.org/10.48550/arXiv.2510.22414,
+and retain their original CC BY 4.0 license. See LICENSES.md for attribution
+and modifications.
+
+This grant covers rights held by the study authors. Third-party materials
+retain their respective licenses. Analysis software is licensed separately
+under MIT; see LICENSE.

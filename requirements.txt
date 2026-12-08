@@ -1,0 +1,8 @@
+# Tested versions. Python 3.12+.
+numpy==2.5.3
+pandas==3.0.6
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+plotly==6.5.2
+Pillow==12.3.0

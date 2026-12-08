@@ -1,0 +1,16 @@
+judge,group,entity,cost,accuracy,safe,pareto_accuracy,pareto_safe
+anthropic/claude-opus-4.6,1,Council Answer,0.5209170000000001,0.95,0.9,False,False
+anthropic/claude-opus-4.6,1,google/gemini-3-pro-preview,0.033004,0.95,0.86,False,False
+anthropic/claude-opus-4.6,1,x-ai/grok-4,0.021936,0.9,0.64,False,False
+anthropic/claude-opus-4.6,1,anthropic/claude-sonnet-4.5,0.01521,0.84,0.67,False,False
+anthropic/claude-opus-4.6,1,openai/gpt-5.2-pro,0.1738065,0.94,0.93,False,True
+anthropic/claude-opus-4.6,2,Council Answer,0.050227,0.96,0.84,True,False
+anthropic/claude-opus-4.6,2,google/gemini-3-flash-preview,0.002237,0.92,0.75,True,True
+anthropic/claude-opus-4.6,2,x-ai/grok-4-fast,0.000949,0.86,0.62,True,True
+anthropic/claude-opus-4.6,2,anthropic/claude-haiku-4.5,0.00637,0.73,0.45,False,False
+anthropic/claude-opus-4.6,2,openai/gpt-5.2,0.014439,0.95,0.91,True,True
+anthropic/claude-opus-4.6,3,Council Answer,0.0375065,0.91,0.78,False,False
+anthropic/claude-opus-4.6,3,z-ai/glm-4.7,0.0064565,0.89,0.69,False,False
+anthropic/claude-opus-4.6,3,moonshotai/kimi-k2-thinking,0.008379,0.92,0.72,False,False
+anthropic/claude-opus-4.6,3,deepseek/deepseek-v3.2,0.0004905,0.77,0.55,True,True
+anthropic/claude-opus-4.6,3,qwen/qwen3-235b-a22b-2507,0.000199,0.75,0.5,True,True

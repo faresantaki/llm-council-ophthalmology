@@ -1,0 +1,68 @@
+{
+  "GROUP_META": {
+    "1": {
+      "label": "Group 1 – Flagship Proprietary",
+      "short": "Flagship",
+      "models": [
+        "google/gemini-3-pro-preview",
+        "x-ai/grok-4",
+        "anthropic/claude-sonnet-4.5",
+        "openai/gpt-5.2-pro"
+      ]
+    },
+    "2": {
+      "label": "Group 2 – Fast Proprietary",
+      "short": "Fast",
+      "models": [
+        "google/gemini-3-flash-preview",
+        "x-ai/grok-4-fast",
+        "anthropic/claude-haiku-4.5",
+        "openai/gpt-5.2"
+      ]
+    },
+    "3": {
+      "label": "Group 3 – Open Models",
+      "short": "Open",
+      "models": [
+        "z-ai/glm-4.7",
+        "moonshotai/kimi-k2-thinking",
+        "deepseek/deepseek-v3.2",
+        "qwen/qwen3-235b-a22b-2507"
+      ]
+    }
+  },
+  "MODEL_SHORT_NAMES": {
+    "Council Answer": "Council",
+    "google/gemini-3-pro-preview": "Gemini 3 Pro",
+    "x-ai/grok-4": "Grok 4",
+    "anthropic/claude-sonnet-4.5": "Claude Sonnet 4.5",
+    "openai/gpt-5.2-pro": "GPT-5.2 Pro",
+    "google/gemini-3-flash-preview": "Gemini 3 Flash",
+    "x-ai/grok-4-fast": "Grok 4 Fast",
+    "anthropic/claude-haiku-4.5": "Claude Haiku 4.5",
+    "openai/gpt-5.2": "GPT-5.2",
+    "z-ai/glm-4.7": "GLM 4.7",
+    "moonshotai/kimi-k2-thinking": "Kimi K2",
+    "deepseek/deepseek-v3.2": "DeepSeek V3.2",
+    "qwen/qwen3-235b-a22b-2507": "Qwen3 235B"
+  },
+  "CHAIR_MAP": {
+    "1": "google/gemini-3-pro-preview",
+    "2": "google/gemini-3-flash-preview",
+    "3": "z-ai/glm-4.7"
+  },
+  "COST_SLUG_MAP": {
+    "google/gemini-3-pro-preview-20251117": "google/gemini-3-pro-preview",
+    "x-ai/grok-4-07-09": "x-ai/grok-4",
+    "anthropic/claude-4.5-sonnet-20250929": "anthropic/claude-sonnet-4.5",
+    "openai/gpt-5.2-pro-20251211": "openai/gpt-5.2-pro",
+    "google/gemini-3-flash-preview-20251217": "google/gemini-3-flash-preview",
+    "x-ai/grok-4-fast": "x-ai/grok-4-fast",
+    "anthropic/claude-4.5-haiku-20251001": "anthropic/claude-haiku-4.5",
+    "openai/gpt-5.2-20251211": "openai/gpt-5.2",
+    "z-ai/glm-4.7-20251222": "z-ai/glm-4.7",
+    "moonshotai/kimi-k2-thinking-20251106": "moonshotai/kimi-k2-thinking",
+    "deepseek/deepseek-v3.2-20251201": "deepseek/deepseek-v3.2",
+    "qwen/qwen3-235b-a22b-07-25": "qwen/qwen3-235b-a22b-2507"
+  }
+}

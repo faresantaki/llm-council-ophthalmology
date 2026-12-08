@@ -1,0 +1,10 @@
+Revise the proposed answer using the critique where clinically justified. Return only a JSON object containing a diagnosis string, exactly four differential strings, and exactly five management strings.
+
+Original question:
+{{query}}
+
+Proposed answer:
+{{answer}}
+
+Critique:
+{{critique}}

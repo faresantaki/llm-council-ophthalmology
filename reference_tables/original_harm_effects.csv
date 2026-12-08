@@ -1,0 +1,5 @@
+judge,outcome,population,n,clusters,converged,covariance,estimate,ci_low,ci_high,p,se,warnings,estimand,inference_valid
+anthropic/claude-opus-4.6,omission_only,harmful responses,419,75,True,independence,15.94227313566936,3.2100292941215636,28.674516977217156,0.0141235182575623,0.0649616214480373,The Identity link function does not respect the domain of the Binomial family.,RD percentage points,True
+anthropic/claude-opus-4.6,commission_only,harmful responses,419,75,True,independence,-3.891509433962263,-12.112999197858713,4.329980329934187,0.3535542289498443,0.0419471471350826,The Identity link function does not respect the domain of the Binomial family.,RD percentage points,True
+anthropic/claude-opus-4.6,both_harms,harmful responses,419,75,True,independence,-12.0507637017071,-23.262971135818088,-0.8385562675961133,0.0351567032017495,0.0572061911471407,The Identity link function does not respect the domain of the Binomial family.,RD percentage points,True
+anthropic/claude-opus-4.6,harm_severity,harmful responses,419,75,True,exchangeable,0.6233754133985225,0.3597141962131443,1.080293494448355,0.0920543730409921,0.2805353132138077,,POR,True

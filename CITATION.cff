@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use these data or analysis code, please cite the study below."
+type: software
+title: "Deliberative LLM councils for ophthalmic clinical reasoning: data and analysis"
+authors:
+  - family-names: Misaghi
+    given-names: Ehsan
+  - family-names: Antaki
+    given-names: Fares
+preferred-citation:
+  type: article
+  title: "Deliberative multi-agent large language models improve clinical reasoning in ophthalmology"
+  authors:
+    - family-names: "Misaghi"
+      given-names: "Ehsan"
+    - family-names: "Berkowitz"
+      given-names: "Sean T"
+    - family-names: "Chen"
+      given-names: "Bing Yu"
+    - family-names: "Chen"
+      given-names: "Qingyu"
+    - family-names: "Duval"
+      given-names: "Renaud"
+    - family-names: "Keane"
+      given-names: "Pearse A"
+    - family-names: "Mammo"
+      given-names: "Danny A"
+    - family-names: "Ong"
+      given-names: "Ariel Yuhan"
+    - family-names: "Sevgi"
+      given-names: "Mertcan"
+    - family-names: "Sharma"
+      given-names: "Sumit"
+    - family-names: "Srivastava"
+      given-names: "Sunil K"
+    - family-names: "Tham"
+      given-names: "Yih Chung"
+    - family-names: "Antaki"
+      given-names: "Fares"
+  journal: arXiv
+  year: 2026
+  month: 3
+  doi: "10.48550/arXiv.2603.21447"
+  url: "https://arxiv.org/abs/2603.21447"

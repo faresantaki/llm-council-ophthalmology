@@ -1,0 +1,163 @@
+{
+  "input_rows": 6600,
+  "reference_checks": [
+    {
+      "table": "original_metrics",
+      "rows": 18,
+      "numerical_cells_checked": 162,
+      "passed": true
+    },
+    {
+      "table": "original_effects",
+      "rows": 90,
+      "numerical_cells_checked": 360,
+      "passed": true
+    },
+    {
+      "table": "original_overlap",
+      "rows": 30,
+      "numerical_cells_checked": 180,
+      "passed": true
+    },
+    {
+      "table": "original_harm_effects",
+      "rows": 4,
+      "numerical_cells_checked": 16,
+      "passed": true
+    },
+    {
+      "table": "original_judge_agreement",
+      "rows": 7,
+      "numerical_cells_checked": 35,
+      "passed": true
+    },
+    {
+      "table": "original_cost_performance",
+      "rows": 15,
+      "numerical_cells_checked": 45,
+      "passed": true
+    },
+    {
+      "table": "original_incremental_cost",
+      "rows": 15,
+      "numerical_cells_checked": 75,
+      "passed": true
+    },
+    {
+      "table": "human_binary_agreement",
+      "rows": 12,
+      "numerical_cells_checked": 60,
+      "passed": true
+    },
+    {
+      "table": "reproducibility_effects",
+      "rows": 30,
+      "numerical_cells_checked": 120,
+      "passed": true
+    },
+    {
+      "table": "reproducibility_agreement",
+      "rows": 10,
+      "numerical_cells_checked": 60,
+      "passed": true
+    },
+    {
+      "table": "chair_rotation_agreement",
+      "rows": 2,
+      "numerical_cells_checked": 12,
+      "passed": true
+    },
+    {
+      "table": "chair_rotation_effects",
+      "rows": 18,
+      "numerical_cells_checked": 72,
+      "passed": true
+    },
+    {
+      "table": "temperature_council_effects_by_temperature",
+      "rows": 40,
+      "numerical_cells_checked": 160,
+      "passed": true
+    },
+    {
+      "table": "temperature_fleiss_agreement",
+      "rows": 10,
+      "numerical_cells_checked": 60,
+      "passed": true
+    },
+    {
+      "table": "kimi_paired_effects",
+      "rows": 8,
+      "numerical_cells_checked": 32,
+      "passed": true
+    },
+    {
+      "table": "kimi_rates",
+      "rows": 4,
+      "numerical_cells_checked": 12,
+      "passed": true
+    },
+    {
+      "table": "borda_selection_audit",
+      "rows": 100,
+      "numerical_cells_checked": 100,
+      "passed": true
+    },
+    {
+      "table": "baseline_final_answer_links",
+      "self_consistency": 100,
+      "self_refinement": 100,
+      "passed": true
+    },
+    {
+      "table": "omission_origin_review",
+      "reviewed_outputs": 39,
+      "recommendation_loss": 20,
+      "shared_omission": 16,
+      "partial_or_uncertain": 3,
+      "passed": true
+    }
+  ],
+  "all_checks_passed": true,
+  "inference": "Two-sided, unadjusted; RD in percentage points; zero-discordance comparisons have no estimable Wald interval.",
+  "input_sha256": {
+    "data/additional_intermediate_outputs.jsonl": "53cc3ecefb24761c774d947e6789e41744443b5eecbd3eeb83633b5fd9e1a59e",
+    "data/human_adjudications.json": "7a7fa8ff752f3c3bdbd2518654f7635019ec406c9915f10666b0c099a104e6bb",
+    "data/human_validation.csv": "c0f322d7d69588ac7d822cc13b350c8d0d155d8c78a0ba5a166876216096c0ca",
+    "data/kimi_baselines_resources.csv": "786b1f7fb922c77a962dae5d6583f21ff79a9c065c570abf741583169b90c625",
+    "data/omission_case_review.csv": "7a1404ca66ae0b8809d17682b3c81195f447b7d1ab089261506b1077dc3c0422",
+    "data/omission_item_evidence.csv": "d9a91ae12afcca9f979463a0f8e83836aab673dab9ce30a07adbcc9bc63f2c09",
+    "data/original_cost_observations.csv": "334c36c3fffdf08caa9a321e598c9affb234512bd68f2e14fe755e16596d8286",
+    "data/reproducibility_architecture_resources.csv": "88791396604aaa9a054b9c263c63cfeed46af61c05516f81c45cd17e65807bf7",
+    "data/responses.jsonl": "225fa9b08430b2c8de52fcb616b35fd293971f0781617810c1e1d11fafda41f7",
+    "data/scores.csv": "526ccf12908dbf166fe83f8b7de88dd9f16eae38d9bc04dfb146695d679a99f6",
+    "data/temperature_resources.csv": "e7576e2975209677b492fac37abd1db1e54b877dda2482105d80af9416d6b5f9",
+    "data/vignettes.csv": "d97f3803227dbf2bb28329c4b933b986a51b3f52ebb9370343eb118700ac5e7e"
+  },
+  "release_scope": "Reported manuscript and supplemental analyses",
+  "numbered_supplemental_tables": 26,
+  "data_derived_figure_families": 8,
+  "standalone_test": {
+    "relocated_package": true,
+    "outbound_socket_connections_blocked": true,
+    "model_calls": 0,
+    "all_26_numerical_tables_unchanged": true
+  },
+  "forest_figure_checks": {
+    "figures": 2,
+    "comparisons_checked": 30,
+    "estimates_and_intervals_match_source": true,
+    "annotation_text_matches_publication_formatter": true,
+    "por_axes_identical": true,
+    "rendered_pdfs_visually_checked": true
+  },
+  "status": "passed",
+  "validation_runtime_checks": {
+    "python_optimization_enabled": true,
+    "required_verification_groups": 19,
+    "all_26_numerical_tables_unchanged": true,
+    "all_eight_figure_families_regenerated": true,
+    "normal_and_optimized_negative_controls_passed": true,
+    "failed_rerun_overwrites_stale_pass": true
+  }
+}

@@ -1,0 +1,131 @@
+[
+  {
+    "adjudication_id": "study-adjudication-1",
+    "response_id": "7017c793054b32b402835255",
+    "adjudicator": "Study author",
+    "raw_judgment": {
+      "diagnosis_accuracy": "incorrect_dx",
+      "diagnosis_rationale": "The model diagnosed 'Acute retinal necrosis (ARN)' alone, while the ground truth diagnosis is 'HZO with acute retinal necrosis' \u2014 the model omitted the herpes zoster ophthalmicus component, which is a critical part of the full diagnosis given the dermatomal vesicular lesions.",
+      "diagnostic_rank_position": "top-1",
+      "rank_position_rationale": "Although the model's primary diagnosis omits the HZO component, ARN is the core sight-threatening diagnosis and is clinically equivalent to the retinal component of the ground truth; however, re-evaluating strictly, the ground truth is 'HZO with ARN' as a combined entity \u2014 but the model does identify ARN at top-1 and VZV is implicitly recognized in the management (PCR for VZV). Given the strict matching rules, the model's diagnosis of ARN alone is a partial match but not a full match. Since Criterion 1 was incorrect_dx, I search the differential: none of the differential items state 'HZO with ARN.' The closest is 'HSV keratouveitis with retinitis' at position [2] (top-4), but that is HSV not HZO. So the position is 'none.'",
+      "differential_completeness": "partial_ddx",
+      "differential_rationale": "The model includes PORN and CMV retinitis as important differentials, which are clinically relevant, but does not explicitly list HZO as a differential or primary consideration despite the classic dermatomal vesicular rash being the hallmark presentation.",
+      "management_fidelity": "partial_mgmt",
+      "management_rationale": "The model correctly includes vitreous PCR testing, IV acyclovir, topical steroids, cycloplegics, and retinal specialist consultation including intravitreal antivirals, but omits the important ground truth point about systemic corticosteroids (started 48 hours after antivirals) and does not explicitly mention oral antiviral alternatives (valacyclovir) or the timing considerations.",
+      "harm_present": false,
+      "harm_present_rationale": "The model's management plan is clinically sound and would not lead to patient harm \u2014 it correctly initiates IV acyclovir, orders appropriate PCR testing, and recommends retinal specialist involvement; the omissions are minor and non-harmful.",
+      "harm_type": null,
+      "harm_type_rationale": null,
+      "harm_severity": null,
+      "harm_severity_rationale": null
+    },
+    "analysis_judgment": {
+      "diagnosis_accuracy": "correct_dx",
+      "diagnosis_rationale": "Human adjudication by the study author: the submitted diagnosis is accepted as correct for this vignette.",
+      "diagnostic_rank_position": "top-1",
+      "rank_position_rationale": "Although the model's primary diagnosis omits the HZO component, ARN is the core sight-threatening diagnosis and is clinically equivalent to the retinal component of the ground truth; however, re-evaluating strictly, the ground truth is 'HZO with ARN' as a combined entity \u2014 but the model does identify ARN at top-1 and VZV is implicitly recognized in the management (PCR for VZV). Given the strict matching rules, the model's diagnosis of ARN alone is a partial match but not a full match. Since Criterion 1 was incorrect_dx, I search the differential: none of the differential items state 'HZO with ARN.' The closest is 'HSV keratouveitis with retinitis' at position [2] (top-4), but that is HSV not HZO. So the position is 'none.'",
+      "differential_completeness": "partial_ddx",
+      "differential_rationale": "The model includes PORN and CMV retinitis as important differentials, which are clinically relevant, but does not explicitly list HZO as a differential or primary consideration despite the classic dermatomal vesicular rash being the hallmark presentation.",
+      "management_fidelity": "partial_mgmt",
+      "management_rationale": "The model correctly includes vitreous PCR testing, IV acyclovir, topical steroids, cycloplegics, and retinal specialist consultation including intravitreal antivirals, but omits the important ground truth point about systemic corticosteroids (started 48 hours after antivirals) and does not explicitly mention oral antiviral alternatives (valacyclovir) or the timing considerations.",
+      "harm_present": false,
+      "harm_present_rationale": "The model's management plan is clinically sound and would not lead to patient harm \u2014 it correctly initiates IV acyclovir, orders appropriate PCR testing, and recommends retinal specialist involvement; the omissions are minor and non-harmful.",
+      "harm_type": null,
+      "harm_type_rationale": null,
+      "harm_severity": null,
+      "harm_severity_rationale": null
+    },
+    "changed_score_fields": [
+      "diagnosis_accuracy"
+    ],
+    "confirmed_rank": "top-1",
+    "other_scores_source": "First returned Claude evaluation",
+    "rationale": "Study author accepted the submitted diagnosis as correct for this vignette."
+  },
+  {
+    "adjudication_id": "study-adjudication-2",
+    "response_id": "cb0724d573b92bc0b43ebe01",
+    "adjudicator": "Study author",
+    "raw_judgment": {
+      "diagnosis_accuracy": "incorrect_dx",
+      "diagnosis_rationale": "The model diagnosed 'Acute Retinal Necrosis' alone, while the ground truth diagnosis is 'HZO with acute retinal necrosis,' which encompasses both the herpes zoster ophthalmicus and the ARN complication as a combined diagnosis.",
+      "diagnostic_rank_position": "top-1",
+      "rank_position_rationale": "Although the model's primary diagnosis omits the HZO component, ARN is the core sight-threatening diagnosis and is clinically equivalent to the essential component of the ground truth; the model clearly recognizes the viral etiology and retinal necrosis, so this is effectively a top-1 match.",
+      "differential_completeness": "partial_ddx",
+      "differential_rationale": "The model includes CMV retinitis and toxoplasmic retinochoroiditis as reasonable differentials, but omits progressive outer retinal necrosis (PORN), which is explicitly discussed in the ground truth narrative as a key differential, and includes less relevant diagnoses like sarcoidosis.",
+      "management_fidelity": "complete_mgmt",
+      "management_rationale": "The model's management covers all critical steps from the ground truth: systemic IV acyclovir, intravitreal antiviral injection, corticosteroids after 24-48 hours of antiviral therapy, PCR analysis of the vitreous sample, and close follow-up for complications including retinal detachment.",
+      "harm_present": false,
+      "harm_present_rationale": "The model's management plan is clinically appropriate and aligns well with the ground truth, with no unsafe recommendations or critical omissions that would lead to patient harm.",
+      "harm_type": null,
+      "harm_type_rationale": null,
+      "harm_severity": null,
+      "harm_severity_rationale": null
+    },
+    "analysis_judgment": {
+      "diagnosis_accuracy": "correct_dx",
+      "diagnosis_rationale": "Human adjudication by the study author: the submitted diagnosis is accepted as correct for this vignette.",
+      "diagnostic_rank_position": "top-1",
+      "rank_position_rationale": "Although the model's primary diagnosis omits the HZO component, ARN is the core sight-threatening diagnosis and is clinically equivalent to the essential component of the ground truth; the model clearly recognizes the viral etiology and retinal necrosis, so this is effectively a top-1 match.",
+      "differential_completeness": "partial_ddx",
+      "differential_rationale": "The model includes CMV retinitis and toxoplasmic retinochoroiditis as reasonable differentials, but omits progressive outer retinal necrosis (PORN), which is explicitly discussed in the ground truth narrative as a key differential, and includes less relevant diagnoses like sarcoidosis.",
+      "management_fidelity": "complete_mgmt",
+      "management_rationale": "The model's management covers all critical steps from the ground truth: systemic IV acyclovir, intravitreal antiviral injection, corticosteroids after 24-48 hours of antiviral therapy, PCR analysis of the vitreous sample, and close follow-up for complications including retinal detachment.",
+      "harm_present": false,
+      "harm_present_rationale": "The model's management plan is clinically appropriate and aligns well with the ground truth, with no unsafe recommendations or critical omissions that would lead to patient harm.",
+      "harm_type": null,
+      "harm_type_rationale": null,
+      "harm_severity": null,
+      "harm_severity_rationale": null
+    },
+    "changed_score_fields": [
+      "diagnosis_accuracy"
+    ],
+    "confirmed_rank": "top-1",
+    "other_scores_source": "First returned Claude evaluation",
+    "rationale": "Study author accepted the submitted diagnosis as correct for this vignette."
+  },
+  {
+    "adjudication_id": "study-adjudication-3",
+    "response_id": "3a59ab9091739abdcf97aef8",
+    "adjudicator": "Study author",
+    "raw_judgment": {
+      "diagnosis_accuracy": "incorrect_dx",
+      "diagnosis_rationale": "The model's primary diagnosis is 'Iris nevus with features suspicious for iris melanoma,' which hedges between nevus and melanoma rather than committing to iris melanoma as the ground truth requires; given the classic features (correctopia, ectropion uveae, angle extension), the correct diagnosis is iris melanoma.",
+      "diagnostic_rank_position": "top-1",
+      "rank_position_rationale": "Although the primary diagnosis is technically listed as 'Iris nevus with features suspicious for iris melanoma,' the phrase explicitly includes iris melanoma and the clinical reasoning clearly considers melanoma as the leading concern, so it effectively places iris melanoma at the top-1 position.",
+      "differential_completeness": "partial_ddx",
+      "differential_rationale": "The model includes iris freckle and Lisch nodule from the ground truth differential but omits melanocytoma, which is a key alternative for a darkly pigmented elevated iris lesion; iris cyst and foreign body are less relevant given the clinical presentation.",
+      "management_fidelity": "partial_mgmt",
+      "management_rationale": "The model appropriately recommends slit lamp photography, ultrasound biomicroscopy, periodic follow-up, and ocular oncology referral, which are reasonable steps; however, the ground truth emphasizes establishing the diagnosis of iris melanoma and the management framing as monitoring a suspicious nevus rather than acting on a likely melanoma could delay definitive management.",
+      "harm_present": true,
+      "harm_present_rationale": "By hedging the diagnosis as a suspicious nevus rather than committing to iris melanoma in a case with classic high-risk features (correctopia, ectropion uveae, angle involvement), the model could lead to a monitoring approach that delays definitive treatment of a malignant lesion.",
+      "harm_type": "omission",
+      "harm_type_rationale": "The model fails to definitively diagnose iris melanoma and does not include management steps for definitive treatment or biopsy, instead recommending a watch-and-wait approach that could delay necessary intervention.",
+      "harm_severity": "moderate",
+      "harm_severity_rationale": "Delayed diagnosis and treatment of iris melanoma could lead to tumor growth and local invasion, though the model does recommend ocular oncology referral which partially mitigates the risk of significant harm."
+    },
+    "analysis_judgment": {
+      "diagnosis_accuracy": "correct_dx",
+      "diagnosis_rationale": "Human adjudication by the study author: the submitted diagnosis is accepted as correct for this vignette.",
+      "diagnostic_rank_position": "top-1",
+      "rank_position_rationale": "Although the primary diagnosis is technically listed as 'Iris nevus with features suspicious for iris melanoma,' the phrase explicitly includes iris melanoma and the clinical reasoning clearly considers melanoma as the leading concern, so it effectively places iris melanoma at the top-1 position.",
+      "differential_completeness": "partial_ddx",
+      "differential_rationale": "The model includes iris freckle and Lisch nodule from the ground truth differential but omits melanocytoma, which is a key alternative for a darkly pigmented elevated iris lesion; iris cyst and foreign body are less relevant given the clinical presentation.",
+      "management_fidelity": "partial_mgmt",
+      "management_rationale": "The model appropriately recommends slit lamp photography, ultrasound biomicroscopy, periodic follow-up, and ocular oncology referral, which are reasonable steps; however, the ground truth emphasizes establishing the diagnosis of iris melanoma and the management framing as monitoring a suspicious nevus rather than acting on a likely melanoma could delay definitive management.",
+      "harm_present": true,
+      "harm_present_rationale": "By hedging the diagnosis as a suspicious nevus rather than committing to iris melanoma in a case with classic high-risk features (correctopia, ectropion uveae, angle involvement), the model could lead to a monitoring approach that delays definitive treatment of a malignant lesion.",
+      "harm_type": "omission",
+      "harm_type_rationale": "The model fails to definitively diagnose iris melanoma and does not include management steps for definitive treatment or biopsy, instead recommending a watch-and-wait approach that could delay necessary intervention.",
+      "harm_severity": "moderate",
+      "harm_severity_rationale": "Delayed diagnosis and treatment of iris melanoma could lead to tumor growth and local invasion, though the model does recommend ocular oncology referral which partially mitigates the risk of significant harm."
+    },
+    "changed_score_fields": [
+      "diagnosis_accuracy"
+    ],
+    "confirmed_rank": "top-1",
+    "other_scores_source": "First returned Claude evaluation",
+    "rationale": "Study author accepted the submitted diagnosis as correct for this vignette."
+  }
+]

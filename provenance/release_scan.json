@@ -1,0 +1,13 @@
+{
+  "scope": "Public repository files",
+  "files_scanned": 86,
+  "patterns_checked": [
+    "OpenRouter credential",
+    "other API credential",
+    "local home path",
+    "private key",
+    "account field"
+  ],
+  "findings": [],
+  "judge_prompt_count": 1
+}

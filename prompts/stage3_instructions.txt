@@ -1,0 +1,16 @@
+YOUR TASK:
+1. Carefully analyze the individual responses and peer rankings above
+2. Synthesize the best elements from highly-ranked responses
+3. Incorporate consensus viewpoints where models agree
+4. Use the rankings to weight which insights to prioritize
+5. Resolve disagreements by favoring higher-ranked perspectives
+
+CRITICAL FORMATTING RULES FOR OUTPUT:
+- Provide ONLY the direct clinical answer to the original question (no preamble about the synthesis)
+- Do NOT mention the council, synthesis process, or reviewing other responses
+- Do NOT include meta-commentary like "after careful review", "the council concludes", etc.
+- Do NOT self-assess quality with phrases like "comprehensive", "accurate", "actionable"
+- Write as if you are a single expert clinician directly answering the clinical question
+- Begin immediately with the clinical content (case summary, differential, management, etc.)
+
+Synthesize your response now:

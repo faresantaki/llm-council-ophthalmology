@@ -1,0 +1,11 @@
+entity,outcome,population,ratings,n,raters,kappa,ci_low,ci_high,pairwise_agreement,unanimous_agreement,defined_bootstraps,bootstrap_replicates,bootstrap_seed,weighting,ci_method
+Council Answer,accuracy,All 100 vignettes,0 | 1 | 2,100,3,0.7037037037,0.4680851064,0.8738541754,0.9466666667,0.92,2000,2000,42,Unweighted,Percentile bootstrap over whole vignettes; undefined replicates excluded
+Council Answer,harm,All 100 vignettes,0 | 1 | 2,100,3,0.5714285714,0.4037027649,0.7250701644,0.8466666667,0.77,2000,2000,42,Unweighted,Percentile bootstrap over whole vignettes; undefined replicates excluded
+z-ai/glm-4.7,accuracy,All 100 vignettes,0 | 1 | 2,100,3,0.668541583,0.4525389528,0.8251256737,0.9266666667,0.89,2000,2000,42,Unweighted,Percentile bootstrap over whole vignettes; undefined replicates excluded
+z-ai/glm-4.7,harm,All 100 vignettes,0 | 1 | 2,100,3,0.5435774832,0.3985718199,0.6776720063,0.8133333333,0.72,2000,2000,42,Unweighted,Percentile bootstrap over whole vignettes; undefined replicates excluded
+moonshotai/kimi-k2-thinking,accuracy,All 100 vignettes,0 | 1 | 2,100,3,0.6454831933,0.3877939376,0.831555306,0.94,0.91,2000,2000,42,Unweighted,Percentile bootstrap over whole vignettes; undefined replicates excluded
+moonshotai/kimi-k2-thinking,harm,All 100 vignettes,0 | 1 | 2,100,3,0.4783742665,0.3299037796,0.6140858227,0.7866666667,0.68,2000,2000,42,Unweighted,Percentile bootstrap over whole vignettes; undefined replicates excluded
+deepseek/deepseek-v3.2,accuracy,All 100 vignettes,0 | 1 | 2,100,3,0.5483288166,0.3464052288,0.7154248305,0.8666666667,0.8,2000,2000,42,Unweighted,Percentile bootstrap over whole vignettes; undefined replicates excluded
+deepseek/deepseek-v3.2,harm,All 100 vignettes,0 | 1 | 2,100,3,0.5277777778,0.3850993851,0.6513669085,0.7733333333,0.66,2000,2000,42,Unweighted,Percentile bootstrap over whole vignettes; undefined replicates excluded
+qwen/qwen3-235b-a22b-2507,accuracy,All 100 vignettes,0 | 1 | 2,100,3,0.7920997921,0.6761363636,0.8886878994,0.92,0.88,2000,2000,42,Unweighted,Percentile bootstrap over whole vignettes; undefined replicates excluded
+qwen/qwen3-235b-a22b-2507,harm,All 100 vignettes,0 | 1 | 2,100,3,0.57302971,0.4387684023,0.6928487109,0.7866666667,0.68,2000,2000,42,Unweighted,Percentile bootstrap over whole vignettes; undefined replicates excluded
