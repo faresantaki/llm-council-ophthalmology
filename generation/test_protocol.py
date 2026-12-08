@@ -49,7 +49,7 @@ class FakeTransport:
         prompt = payload['messages'][0]['content']
         if 'Model Response (Anonymous response):' in prompt:
             text = rating()
-        elif prompt.startswith('Review this proposed ophthalmology answer'):
+        elif prompt.startswith('Review the proposed answer to this ophthalmology vignette'):
             text = 'Fixture critique'
         elif 'FINAL RANKING:' in prompt and 'STAGE 1 - Individual Responses:' not in prompt:
             text = 'Fixture peer review\nFINAL RANKING:\n1. Response A\n2. Response B\n3. Response C\n4. Response D'

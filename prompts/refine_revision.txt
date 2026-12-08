@@ -1,4 +1,6 @@
-Revise the proposed answer using the critique where clinically justified. Return only a JSON object containing a diagnosis string, exactly four differential strings, and exactly five management strings.
+Revise the proposed answer using the critique where clinically justified. Retain correct content and do not make changes solely because a critique was requested.
+
+Return strict JSON with exactly three keys: 'diagnosis', 'differential', and 'management'. 'diagnosis' MUST be the single most likely diagnosis. 'differential' MUST be a list of 4 additional possible diagnoses to consider. 'management' MUST be a list of 5 appropriate next steps (1 sentence each). Return only the JSON object.
 
 Original question:
 {{query}}

@@ -172,6 +172,7 @@
     "interrupted_generation_and_resume_verified": true,
     "accepted_call_records_unchanged_on_resume": true,
     "persistent_retry_and_budget_limits_verified": true,
-    "published_data_configs_prompts_reference_tables_and_figures_unchanged": true
+    "published_data_configs_reference_tables_and_figures_unchanged": true,
+    "refinement_templates_match_recorded_requests": true
   }
 }

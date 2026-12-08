@@ -1,4 +1,6 @@
-Review this proposed ophthalmology answer for diagnostic mistakes, missing important alternatives, unsafe recommendations, and missing critical management actions. Explain the corrections needed. You have no reference answer.
+Review the proposed answer to this ophthalmology vignette for diagnostic mistakes, missing important differential diagnoses, inappropriate or potentially harmful recommendations, and missing critical management actions.
+
+Identify any problems and explain specific corrections where clinically justified. If no corrections are needed, state this explicitly.
 
 Original question:
 {{query}}
